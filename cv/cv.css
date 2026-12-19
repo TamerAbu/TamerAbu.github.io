@@ -1,0 +1,55 @@
+/* The printable CV. Open ai.html or fullstack.html in Chrome and print to PDF (A4, no margins, background graphics on). */
+@import url("https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&display=swap");
+
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; }
+:root {
+  --ink: #0c0e12; --text: #262a32; --steel: #5f6673; --rule: #dde0e5; --tint: #f1f2f4;
+  --spectrum: linear-gradient(90deg, #6fa8ff, #a283ff 38%, #ff7fbf 68%, #ffb877);
+}
+html { background: #e6e8ec; }
+body {
+  margin: 0; font: 400 8.9pt/1.4 "Geist", system-ui, sans-serif; color: var(--text);
+  -webkit-print-color-adjust: exact; print-color-adjust: exact;
+}
+.page { width: 210mm; height: 297mm; margin: 0 auto; padding: 11mm 14mm 10mm; background: #fff; overflow: hidden; display: flex; flex-direction: column; }
+@media screen { .page { margin: 24px auto; box-shadow: 0 10px 40px rgb(12 14 18 / .15); } }
+a { color: inherit; text-decoration: none; }
+b, strong { font-weight: 600; color: var(--ink); }
+
+header { display: flex; justify-content: space-between; align-items: flex-end; gap: 1rem; padding-bottom: 3.2mm; }
+h1 { margin: 0; font-size: 23pt; font-weight: 600; letter-spacing: -.035em; line-height: 1; color: var(--ink); }
+.role { white-space: nowrap; margin: 1.6mm 0 0; font-size: 10.2pt; font-weight: 500; color: var(--steel); }
+.contact { white-space: nowrap; text-align: right; font-size: 8.4pt; line-height: 1.55; color: var(--steel); }
+.contact a { color: var(--ink); }
+.band { height: 2px; border-radius: 2px; background: var(--spectrum); }
+
+.summary { margin: 3.2mm 0 0; font-size: 9pt; line-height: 1.45; }
+
+.facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2mm; margin: 3.2mm 0 0; }
+.facts div { padding: 2mm 3mm; border-radius: 2.4mm; background: var(--tint); }
+.facts b { display: block; font: 500 13pt/1.1 "Geist Mono", ui-monospace, monospace; letter-spacing: -.02em; }
+.facts span { display: block; margin-top: .8mm; font-size: 7.6pt; line-height: 1.3; color: var(--steel); }
+
+h2 { margin: 4.2mm 0 1.6mm; padding-bottom: 1mm; border-bottom: 1px solid var(--rule); font-size: 7.8pt; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--steel); }
+.job { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 1.4mm; }
+.job b { font-size: 10pt; }
+.job span { color: var(--steel); }
+.job time { font-size: 8.4pt; color: var(--steel); white-space: nowrap; }
+h3 { margin: 1.9mm 0 .4mm; font-size: 9.2pt; font-weight: 600; color: var(--ink); }
+h3 span { font-weight: 400; color: var(--steel); }
+ul { margin: 0; padding-left: 4mm; }
+li { margin: .4mm 0; padding-left: .5mm; }
+li::marker { color: #9aa0ab; }
+
+.own { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 3mm; }
+.own h3 { margin-top: 0; }
+.own p { margin: 0; font-size: 8.5pt; line-height: 1.42; }
+
+.skills { display: grid; grid-template-columns: 27mm 1fr; row-gap: 1.1mm; column-gap: 3mm; margin: 0; }
+.skills dt { font-weight: 600; color: var(--ink); }
+.skills dd { margin: 0; }
+
+.foot { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; margin-top: auto; }
+.foot h2 { margin-top: 3.2mm; }
+.foot p { margin: 0; white-space: nowrap; }

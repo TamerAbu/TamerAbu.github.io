@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Tamer Abu-Shakra CV</title>
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="cv.css">
+</head>
+<body>
+<main class="page">
+  <header>
+    <div>
+      <h1>Tamer Abu-Shakra</h1>
+      <p class="role">AI Engineer · RAG · LLM agents and MCP · Evals</p>
+    </div>
+    <p class="contact">
+      <a href="mailto:tamer11155@gmail.com">tamer11155@gmail.com</a> · <a href="https://tamerabu.github.io/">tamerabu.github.io</a><br>
+      <a href="https://www.linkedin.com/in/tamer-abu-shakra">linkedin.com/in/tamer-abu-shakra</a> · <a href="https://github.com/TamerAbu">github.com/TamerAbu</a>
+    </p>
+  </header>
+  <div class="band"></div>
+
+  <p class="summary">AI engineer who takes LLM features from prototype to production: <b>RAG pipelines</b>, <b>agents and tool use with MCP</b>, and <b>evaluation</b>, on a full-stack TypeScript platform underneath. At Moveo I built the <b>AI car search on freesbe.com</b> and an <b>AI code-review agent</b>, and led a <b>backend re-platform that lost zero records</b>. <b>Claude Certified Developer – Foundations.</b></p>
+
+  <div class="facts">
+    <div><b>4</b><span>live client products I shipped at Moveo</span></div>
+    <div><b>0</b><span>records lost in a live backend re-platform</span></div>
+    <div><b>CCD-F</b><span>Claude Certified Developer, Foundations (Anthropic)</span></div>
+    <div><b>2</b><span>iPhone apps I build and ship on my own</span></div>
+  </div>
+
+  <h2>Experience</h2>
+  <div class="job"><div><b>AI and Full-Stack Engineer</b> <span>· Moveo Group, for Carasso Motors</span></div><time>2025 – present</time></div>
+
+  <h3>AI search <span>· freesbe.com Smart Search</span></h3>
+  <ul>
+    <li>Built a <b>RAG car-recommendation engine</b>. GPT extracts intent from free-text Hebrew or English queries, retrieval hard-filters live inventory and <b>re-ranks with embeddings and MMR</b>, and the answer <b>streams over SSE</b> as a grounded recommendation, kept fast with caching and scheduled re-indexing.</li>
+    <li>Built an <b>offline eval harness</b> that gates every prompt and ranking change: a golden-query corpus, golden-run comparisons, an <b>LLM-as-judge</b> scorer, a labeling UI and a results dashboard.</li>
+  </ul>
+
+  <h3>AI-native engineering <span>· Claude Code agents</span></h3>
+  <ul>
+    <li>Built the team's <b>AI code-review agent</b>, a Claude Code skill with sub-agents. It resolves each PR to its spec, checks the diff against acceptance criteria and team standards, and learns from reviewer feedback.</li>
+    <li>Built an engineering agent that exposes specs, tickets and repos as <b>MCP tools</b>, and wrote the specs and standards the agents enforce.</li>
+  </ul>
+
+  <h3>Backend re-platform <span>· Freesbe Connected Car app, lead backend engineer</span></h3>
+  <ul>
+    <li>Led the move from Strapi 4 to a <b>NestJS gateway with Prisma and PostgreSQL</b>. A pass-through proxy and a <b>response-diff harness</b> proved parity endpoint by endpoint, so users never noticed the switch.</li>
+    <li>Built a <b>resumable migration CLI</b> (full, delta and resync modes) that moved every customer, car and notification <b>with zero data loss</b>. Built the app's leasing product end to end, led its <b>React Native New Architecture</b> migration and own its iOS and Android releases.</li>
+  </ul>
+
+  <h3>Commerce and web <span>· Metro.co.il, Laufer VIP</span></h3>
+  <ul>
+    <li>Designed the <b>Metro.co.il</b> commerce backend: a NestJS gateway over Medusa and Strapi that validates every upstream response, an idempotent catalog sync, and a Next.js App Router storefront.</li>
+    <li>Built <b>Laufer VIP</b>'s booking portal: flight lookup first, then an accessible 8-step flow from service choice to payment.</li>
+  </ul>
+
+  <h2>My own work</h2>
+  <div class="own">
+    <div><h3>Axo: AI Dev Exam Coach</h3><p>A native <b>SwiftUI</b> iPhone app for the Claude certification: 395 lesson steps, 216 exam-style questions and a timed mock exam, in Hebrew or English.</p></div>
+    <div><h3>LineApp and Studio.515</h3><p>Two <b>Expo</b> apps on one <b>Supabase</b> backend, with a <b>Hebrew AI assistant</b> with per-shop isolation, budget metering and golden-set evals. 162 migrations, 47 pgTAP suites.</p></div>
+    <div><h3>Lumora 1</h3><p>A concept launch site for a fictional AI model, written from scratch in <b>WebGL, canvas and CSS</b> with no libraries. <a href="https://tamerabu.github.io/lumora/">tamerabu.github.io/lumora</a></p></div>
+  </div>
+
+  <h2>Skills</h2>
+  <dl class="skills">
+    <dt>AI and LLMs</dt><dd>RAG pipelines, embeddings and re-ranking, vector search, LLM evals and LLM-as-judge, MCP servers and tools, agents and tool use, OpenAI API, SSE streaming, Claude Code skills and sub-agents</dd>
+    <dt>Backend</dt><dd>NestJS, Node.js, TypeScript, PostgreSQL, Prisma, Redis, Supabase, Strapi, Medusa, REST and BFF APIs, Nx</dd>
+    <dt>Frontend, mobile</dt><dd>Next.js (App Router, SSR), React, React Native (New Architecture), Expo, SwiftUI, WebGL</dd>
+    <dt>DevOps</dt><dd>Docker, GitHub Actions, AWS, nginx, Sentry, zero-downtime cutovers</dd>
+  </dl>
+
+  <div class="foot">
+    <div><h2>Education</h2><p><b>B.Sc. Computer Science</b>, Ben-Gurion University · 2021 – 2025</p></div>
+    <div><h2>Languages</h2><p>Hebrew (native) · English (fluent) · Arabic (conversational)</p></div>
+  </div>
+</main>
+</body>
+</html>

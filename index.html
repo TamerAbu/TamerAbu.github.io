@@ -1,0 +1,693 @@
+<!doctype html>
+<html lang="en" data-lens="ai">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tamer Abu-Shakra, AI and full-stack engineer</title>
+  <meta name="description" content="I build AI search, LLM agents and the backends under them. freesbe.com Smart Search, the Freesbe app, Metro.co.il and Laufer VIP.">
+  <link rel="canonical" href="https://tamerabu.github.io/">
+  <meta name="theme-color" content="#eceef1">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://tamerabu.github.io/">
+  <meta property="og:title" content="Tamer Abu-Shakra, AI and full-stack engineer">
+  <meta property="og:description" content="AI and full-stack engineer. RAG search, LLM agents and evals in production, plus the TypeScript platform underneath.">
+  <meta property="og:image" content="https://tamerabu.github.io/assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@200..700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='16' fill='%230C0E12'/><text x='16' y='22' font-family='Arial' font-weight='800' font-size='15' fill='white' text-anchor='middle'>TA</text></svg>">
+</head>
+<body>
+  <a class="skip" href="#projects">Skip to projects</a>
+
+  <header class="bar">
+    <a class="mark" href="#top" aria-label="Back to top">Tamer Abu-Shakra</a>
+    <fieldset class="lens" aria-label="Read this page as">
+      <legend class="sr">Read as</legend>
+      <label><input type="radio" name="lens" value="ai" checked><span>AI engineer</span></label>
+      <label><input type="radio" name="lens" value="be"><span>Backend engineer</span></label>
+    </fieldset>
+    <nav class="nav" aria-label="Sections">
+      <a href="#projects">Projects</a>
+      <a href="#platform">AI</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact" class="nav-cta">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- ============ HERO ============ -->
+    <section class="hero" aria-labelledby="name">
+      <p class="hero-line"><span class="live-dot" aria-hidden="true"></span>AI and full-stack engineer at Moveo Group, building for Carasso Motors</p>
+      <h1 id="name" class="name"><span class="n-word">Tamer</span> <span class="n-word">Abu-Shakra</span></h1>
+
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="role">
+            <span data-only="ai">I take RAG, LLM agents and evals from prototype to production, and I own the TypeScript platform underneath.</span>
+            <span data-only="be">I design APIs, data models and migrations, and ship them to production with CI/CD.</span>
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#projects">See what I've shipped</a>
+            <a class="btn btn-ghost" data-only="ai" href="assets/Tamer-Abu-Shakra-CV-AI.pdf" download>Download CV</a>
+            <a class="btn btn-ghost" data-only="be" href="assets/Tamer-Abu-Shakra-CV-FullStack.pdf" download>Download CV</a>
+          </div>
+          <a class="cert-chip" href="#platform"><span aria-hidden="true">✓</span> Claude Certified Developer – Foundations</a>
+        </div>
+
+        <div class="console" role="region" aria-label="Ask about my work">
+          <div class="console-top">
+            <img class="console-axo" id="console-axo" src="assets/axo/axo-idle.svg" alt="" aria-hidden="true">
+            <span>Ask about my work</span>
+          </div>
+          <form class="ask" id="ask" autocomplete="off">
+            <label for="q" class="sr">Your question</label>
+            <div class="ask-row">
+              <input id="q" name="q" type="text" placeholder="What's the hardest thing you've shipped?" spellcheck="false">
+              <button type="submit">Ask</button>
+            </div>
+          </form>
+          <div class="answer" id="answer" aria-live="polite"></div>
+          <div class="chips" aria-label="Suggested questions">
+            <button type="button" class="chip">How does your car search work?</button>
+            <button type="button" class="chip">How did the migration lose nothing?</button>
+            <button type="button" class="chip">What did you build with MCP?</button>
+            <button type="button" class="chip">Who is Axo?</button>
+            <button type="button" class="chip">What is Lumora?</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WALL OF SHIPPED SCREENS ============ -->
+    <section class="wall dark" aria-label="Screens from products I've shipped">
+      <div class="wall-stage" aria-hidden="true">
+        <div class="wall-grid">
+          <div class="col col-phone" style="--dur:46s">
+            <div class="track">
+              <img src="assets/shots/app-1.jpg" alt=""><img src="assets/shots/laufer-mobile.jpg" alt=""><img src="assets/shots/app-3.jpg" alt="">
+              <img src="assets/shots/app-1.jpg" alt=""><img src="assets/shots/laufer-mobile.jpg" alt=""><img src="assets/shots/app-3.jpg" alt="">
+            </div>
+          </div>
+          <div class="col col-wide" style="--dur:60s">
+            <div class="track rev">
+              <img src="assets/shots/freesbe-ai.jpg" alt=""><img src="assets/shots/metro-desktop.jpg" alt=""><img src="assets/shots/laufer-desktop.jpg" alt=""><img src="assets/shots/freesbe-desktop.jpg" alt="">
+              <img src="assets/shots/freesbe-ai.jpg" alt=""><img src="assets/shots/metro-desktop.jpg" alt=""><img src="assets/shots/laufer-desktop.jpg" alt=""><img src="assets/shots/freesbe-desktop.jpg" alt="">
+            </div>
+          </div>
+          <div class="col col-phone" style="--dur:40s">
+            <div class="track">
+              <img src="assets/shots/metro-mobile.jpg" alt=""><img src="assets/shots/app-2.jpg" alt=""><img src="assets/shots/freesbe-mobile.jpg" alt="">
+              <img src="assets/shots/metro-mobile.jpg" alt=""><img src="assets/shots/app-2.jpg" alt=""><img src="assets/shots/freesbe-mobile.jpg" alt="">
+            </div>
+          </div>
+          <div class="col col-wide" style="--dur:54s">
+            <div class="track rev">
+              <img src="assets/shots/metro-desktop.jpg" alt=""><img src="assets/shots/freesbe-desktop.jpg" alt=""><img src="assets/shots/freesbe-ai.jpg" alt=""><img src="assets/shots/laufer-desktop.jpg" alt="">
+              <img src="assets/shots/metro-desktop.jpg" alt=""><img src="assets/shots/freesbe-desktop.jpg" alt=""><img src="assets/shots/freesbe-ai.jpg" alt=""><img src="assets/shots/laufer-desktop.jpg" alt="">
+            </div>
+          </div>
+          <div class="col col-phone" style="--dur:50s">
+            <div class="track">
+              <img src="assets/shots/app-4.jpg" alt=""><img src="assets/shots/freesbe-mobile.jpg" alt=""><img src="assets/shots/app-2.jpg" alt="">
+              <img src="assets/shots/app-4.jpg" alt=""><img src="assets/shots/freesbe-mobile.jpg" alt=""><img src="assets/shots/app-2.jpg" alt="">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="metrics reveal">
+        <div class="metric m-prs">
+          <p class="num"><span data-to="4">4</span></p>
+          <p class="lbl">live client products I shipped at Moveo</p>
+          <div class="viz-grid" aria-hidden="true"></div>
+        </div>
+        <div class="metric m-migrate">
+          <div class="mig-nums">
+            <div><p class="num"><span data-to="100">100</span>%</p><p class="lbl">of records moved to a new backend</p></div>
+            <div class="zero"><p class="num">0</p><p class="lbl">lost</p></div>
+          </div>
+          <div class="viz-mig" aria-hidden="true">
+            <div class="mig-row"><span>Customers</span><i style="--w:100%;--d:0s"></i><b>100%</b></div>
+            <div class="mig-row"><span>Cars</span><i style="--w:100%;--d:.2s"></i><b>100%</b></div>
+            <div class="mig-row"><span>Notifications</span><i style="--w:100%;--d:.4s"></i><b>100%</b></div>
+          </div>
+        </div>
+        <div class="metric m-users">
+          <p class="num"><span data-to="2">2</span></p>
+          <p class="lbl">iPhone apps I build and ship on my own</p>
+          <svg class="viz-spark" viewBox="0 0 120 36" preserveAspectRatio="none" aria-hidden="true"><path class="area" d="M0 34 L0 30 L12 28 L22 29 L32 24 L42 26 L52 19 L62 21 L72 13 L82 16 L92 8 L102 11 L112 4 L120 6 L120 34 Z"/><path class="line" pathLength="1" d="M0 30 L12 28 L22 29 L32 24 L42 26 L52 19 L62 21 L72 13 L82 16 L92 8 L102 11 L112 4 L120 6"/><circle cx="112" cy="4" r="2.6"/></svg>
+        </div>
+        <div class="metric m-devices">
+          <p class="num"><span data-to="162">162</span></p>
+          <p class="lbl">database migrations in LineApp, guarded by 47 pgTAP suites</p>
+          <div class="viz-bars" aria-hidden="true"><i style="--w:29%"><span>47</span></i><i class="now" style="--w:100%"><span>162</span></i></div>
+        </div>
+        <div class="metric m-products">
+          <p class="num"><span data-to="8">8</span></p>
+          <p class="lbl">exam domains Axo covers, end to end</p>
+          <div class="viz-dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section id="projects" class="projects" aria-labelledby="projects-h">
+      <div class="projects-intro">
+        <h2 id="projects-h">Things I've shipped</h2>
+        <p>Products live in production, plus the apps I build on my own. Real screens, and a look at the engineering behind each one.</p>
+      </div>
+
+      <nav class="index" aria-label="Project index">
+        <a class="idx" href="#p-search" style="--ai:1;--be:4"><span class="idx-shot"><img src="assets/thumbs/freesbe-ai.jpg" alt="" loading="lazy"></span><span class="idx-tag live">Live</span><b>freesbe.com Smart Search</b><span>RAG search with evals</span></a>
+        <a class="idx" href="#p-axo" style="--ai:2;--be:6"><span class="idx-shot phone-shot" style="--bg:#5ec7f0"><img src="assets/axo/screens/01_path.jpg" alt="" loading="lazy"></span><span class="idx-tag own">My app</span><b>Axo: AI Dev Exam Coach</b><span>SwiftUI study app</span></a>
+        <a class="idx" href="#p-app" style="--ai:3;--be:1"><span class="idx-shot phone-shot" style="--bg:#2dd4bf"><img src="assets/shots/app-1.jpg" alt="" loading="lazy"></span><span class="idx-tag live">Live</span><b>Freesbe app</b><span>Zero-data-loss re-platform</span></a>
+        <a class="idx" href="#p-lineapp" style="--ai:4;--be:3"><span class="idx-shot phone-shot" style="--bg:#c7d2fe"><img src="assets/lineapp/calendar-day.jpg?v=2" alt="" loading="lazy"></span><span class="idx-tag own">My app</span><b>LineApp and Studio.515</b><span>Supabase and a Hebrew AI assistant</span></a>
+        <a class="idx" href="#p-commerce" style="--ai:5;--be:2"><span class="idx-shot"><img src="assets/thumbs/metro-desktop.jpg" alt="" loading="lazy"></span><span class="idx-tag live">Live</span><b>Metro.co.il</b><span>Greenfield commerce platform</span></a>
+        <a class="idx" href="#p-laufer" style="--ai:6;--be:5"><span class="idx-shot"><img src="assets/thumbs/laufer-desktop.jpg" alt="" loading="lazy"></span><span class="idx-tag live">Live</span><b>Laufer VIP</b><span>Airport services booking</span></a>
+        <a class="idx" href="#p-lumora" style="--ai:7;--be:7"><span class="idx-shot" style="--bg:#eceef1"><img src="assets/lumora/hero.jpg" alt="" loading="lazy" style="object-position:38% 50%"></span><span class="idx-tag concept">Concept</span><b>Lumora 1</b><span>WebGL launch site concept</span></a>
+      </nav>
+
+      <div class="cases">
+
+        <!-- Freesbe.com Smart Search -->
+        <article class="case case-freesbe" id="p-search" style="--ai:1;--be:4" aria-labelledby="c1">
+          <div class="case-head">
+            <div>
+              <p class="client"><span class="swatch" style="--c:#19d3c5"></span>freesbe.com, for Carasso Motors</p>
+              <h3 id="c1">AI car search that understands what you mean</h3>
+            </div>
+            <a class="live" href="https://www.freesbe.com/" target="_blank" rel="noopener">Open freesbe.com</a>
+          </div>
+
+          <div class="case-media">
+            <figure class="browser pan" tabindex="0" aria-label="freesbe.com Smart Search results page. Hover or focus to scroll it.">
+              <div class="chrome"><i></i><i></i><i></i><span class="url">freesbe.com/smart-search</span></div>
+              <div class="viewport"><img src="assets/shots/freesbe-ai-full.jpg" alt="freesbe.com Smart Search showing 25 results for a Hebrew query about a family electric car with a large trunk" loading="lazy"></div>
+            </figure>
+            <figure class="iphone phone-float" style="--sb:#fff;--sbt:#111"><div class="screen"><div class="status"><span>9:41</span><svg viewBox="0 0 54 12" aria-hidden="true"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="6" width="3" height="6" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/><rect x="25" y="1" width="23" height="10" rx="3" fill="none" stroke="currentColor" stroke-width="1.2"/><rect x="27" y="3" width="17" height="6" rx="1.5"/><rect x="49.5" y="4" width="2" height="4" rx="1"/></svg></div><img src="assets/shots/freesbe-mobile.jpg" alt="freesbe.com home page on a phone, with the AI search box" loading="lazy"></div></figure>
+          </div>
+
+          <div class="case-body">
+            <div class="case-text">
+              <p class="lede">Someone types <em>"I'm looking for a family electric car with a big trunk"</em> in Hebrew or English. My engine works out what they mean, filters live inventory, ranks the best matches and streams back a grounded recommendation across new, zero-km, leasing and used cars.</p>
+              <ul class="points">
+                <li><strong>Intent extraction</strong> with OpenAI GPT turns free text into structured filters.</li>
+                <li><strong>Retrieval</strong> hard-filters live inventory, then <strong>re-ranks with embeddings and MMR</strong> so results stay relevant and diverse.</li>
+                <li>The answer <strong>streams over SSE</strong>. Redis caching and scheduled re-indexing keep it fast and fresh.</li>
+                <li>An <strong>offline eval harness</strong> gates every prompt or ranking change: a golden-query corpus, golden-run comparisons, an LLM-as-judge scorer, a labeling UI and a results dashboard.</li>
+              </ul>
+            </div>
+            <dl class="facts-card">
+              <div><dt>Built at</dt><dd>Moveo Group</dd></div>
+              <div><dt>Languages</dt><dd>Hebrew and English</dd></div>
+              <div><dt>Stack</dt><dd>OpenAI API, embeddings, MMR, SSE, Redis, NestJS</dd></div>
+            </dl>
+          </div>
+
+          <div class="diagram" aria-label="How a search request flows">
+            <p class="diagram-title">How a query becomes an answer</p>
+            <ol class="flow">
+              <li><b>Free-text query</b><span>Hebrew or English</span></li>
+              <li><b>Intent extraction</b><span>OpenAI GPT</span></li>
+              <li><b>Hard filters</b><span>Live inventory</span></li>
+              <li><b>Re-rank</b><span>Embeddings + MMR</span></li>
+              <li class="end"><b>Streamed answer</b><span>SSE, grounded</span></li>
+            </ol>
+            <div class="flow-side">
+              <p><b>Kept fast</b> Redis cache and scheduled re-indexing</p>
+              <p><b>Kept honest</b> Golden queries, then LLM-as-judge, then the change ships</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Freesbe app -->
+        <article class="case case-app" id="p-app" style="--ai:3;--be:1" aria-labelledby="c2">
+          <div class="case-head">
+            <div>
+              <p class="client"><span class="swatch" style="--c:#19d3c5"></span>Freesbe Connected Car app, iOS and Android</p>
+              <h3 id="c2">A car app, and the backend I rebuilt under it without users noticing</h3>
+            </div>
+            <a class="live" href="https://apps.apple.com/il/app/freesbe/id6472210103" target="_blank" rel="noopener">See it on the App Store</a>
+          </div>
+
+          <div class="case-media axo-fan" aria-label="Freesbe app screens from the App Store">
+            <div class="fan-scene">
+              <figure class="fan-card" style="--i:0"><img src="assets/shots/app-1.jpg" alt="Freesbe app: all your car's information in one place" loading="lazy"></figure>
+              <figure class="fan-card" style="--i:1"><img src="assets/shots/app-2.jpg" alt="Freesbe app: track charging status" loading="lazy"></figure>
+              <figure class="fan-card" style="--i:2"><img src="assets/shots/app-3.jpg" alt="Freesbe app: find charging stations on a map" loading="lazy"></figure>
+              <figure class="fan-card" style="--i:3"><img src="assets/shots/app-4.jpg" alt="Freesbe app: quick actions" loading="lazy"></figure>
+            </div>
+          </div>
+
+          <div class="case-body">
+            <div class="case-text">
+              <p class="lede">I'm the lead engineer on the app's backend and I own its iOS and Android releases. The app moved to a new backend while drivers kept using it.</p>
+              <ul class="points">
+                <li><strong>Re-platform:</strong> from Strapi 4 to a TypeScript monorepo with a NestJS gateway, Prisma and PostgreSQL.</li>
+                <li><strong>Proof of parity:</strong> a pass-through proxy and a response-diff harness compared old and new responses endpoint by endpoint before each switch.</li>
+                <li><strong>Leasing product, end to end:</strong> one switcher for owned, guest and leased cars, service booking, and cases and referrals synced with the CRM.</li>
+                <li><strong>React Native New Architecture</strong> migration, from the Bridge to JSI.</li>
+              </ul>
+            </div>
+            <dl class="facts-card">
+              <div><dt>My role</dt><dd>Lead backend engineer, release owner</dd></div>
+              <div><dt>Built at</dt><dd>Moveo Group</dd></div>
+              <div><dt>Stack</dt><dd>NestJS, Prisma, PostgreSQL, React Native</dd></div>
+            </dl>
+          </div>
+
+          <div class="diagram" aria-label="How the migration was proven safe">
+            <p class="diagram-title">How the cutover stayed invisible</p>
+            <ol class="flow">
+              <li><b>Freesbe app</b><span>Real traffic</span></li>
+              <li><b>Pass-through proxy</b><span>Routes each endpoint</span></li>
+              <li class="fork"><b>Old and new</b><span class="pair"><em>Strapi 4</em><em>NestJS + Prisma</em></span></li>
+              <li><b>Response diff</b><span>Per endpoint</span></li>
+              <li class="end ok"><b>Parity, then switch</b><span>One route at a time</span></li>
+            </ol>
+            <table class="parity" aria-label="Migration parity: records in the old and new systems">
+              <thead>
+                <tr><th scope="col">Records moved by the migration CLI</th><th scope="col">Moved</th><th scope="col">Lost</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">Customers</th><td>Every record</td><td class="zero">0</td></tr>
+                <tr><th scope="row">Cars and their history</th><td>Every record</td><td class="zero">0</td></tr>
+                <tr><th scope="row">Notifications</th><td>Every record</td><td class="zero">0</td></tr>
+              </tbody>
+            </table>
+            <p class="diagram-note">The CLI is resumable, with full, delta and resync modes, so it could run again safely right up to cutover.</p>
+          </div>
+        </article>
+
+        <!-- Metro -->
+        <article class="case case-metro" id="p-commerce" style="--ai:5;--be:2" aria-labelledby="c3">
+          <div class="case-head">
+            <div>
+              <p class="client"><span class="swatch" style="--c:#5fd4d0"></span>Metro.co.il and the Carasso accessories marketplace</p>
+              <h3 id="c3">A greenfield commerce platform for motorcycles, scooters and gear</h3>
+            </div>
+            <a class="live" href="https://www.metro.co.il/" target="_blank" rel="noopener">Open metro.co.il</a>
+          </div>
+
+          <div class="case-media">
+            <figure class="browser pan" tabindex="0" aria-label="metro.co.il home page. Hover or focus to scroll it.">
+              <div class="chrome"><i></i><i></i><i></i><span class="url">metro.co.il</span></div>
+              <div class="viewport"><img src="assets/shots/metro-full.jpg" alt="metro.co.il home page with motorcycles, deals, accessories and a magazine" loading="lazy"></div>
+            </figure>
+            <figure class="iphone phone-float" style="--sb:#fff;--sbt:#111"><div class="screen"><div class="status"><span>9:41</span><svg viewBox="0 0 54 12" aria-hidden="true"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="6" width="3" height="6" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/><rect x="25" y="1" width="23" height="10" rx="3" fill="none" stroke="currentColor" stroke-width="1.2"/><rect x="27" y="3" width="17" height="6" rx="1.5"/><rect x="49.5" y="4" width="2" height="4" rx="1"/></svg></div><img src="assets/shots/metro-mobile.jpg" alt="metro.co.il on a phone" loading="lazy"></div></figure>
+          </div>
+
+          <div class="case-body">
+            <div class="case-text">
+              <p class="lede">I designed the commerce backend from zero: a NestJS gateway over Medusa and Strapi, fed by the company's ERP, with a Next.js App Router storefront on top.</p>
+              <ul class="points">
+                <li><strong>Every upstream response is validated</strong> at the gateway, so a bad payload from a vendor system can't break a page.</li>
+                <li><strong>Catalog pipeline:</strong> staging, then an idempotent sync across thousands of SKUs. Running it twice changes nothing.</li>
+                <li><strong>CI/CD</strong> with Docker and GitHub Actions, and push-to-deploy.</li>
+                <li><strong>URL architecture:</strong> slug policy, 7 page types and redirects from the legacy site.</li>
+              </ul>
+            </div>
+            <dl class="facts-card">
+              <div><dt>Type</dt><dd>Greenfield</dd></div>
+              <div><dt>Catalog</dt><dd>Thousands of SKUs from the ERP</dd></div>
+              <div><dt>Page types</dt><dd>7</dd></div>
+              <div><dt>Stack</dt><dd>NestJS, Medusa, Strapi, Next.js (SSR), Docker, GitHub Actions</dd></div>
+            </dl>
+          </div>
+
+          <div class="diagram diagram-axo reveal" aria-label="How the catalog gets from the ERP to the storefront">
+            <div class="axo-copy">
+              <p class="diagram-title">The layers under metro.co.il</p>
+              <p class="axo-hint">Follow one product from the ERP up to the page. Point at a layer to stop on it. The product is an example.</p>
+              <ol class="layers">
+                <li data-z="4" tabindex="0" style="--c:#ffffff"><b>Next.js storefront</b><span>App Router, SSR, 7 page types</span><div class="layer-more"><div><p>The page is rendered on the server under one of 7 page types, with slug rules and redirects from the old URLs.</p><code><em>GET</em> /helmets/full-face-helmet-m  <i>200 SSR</i></code></div></div></li>
+                <li data-z="3" tabindex="0" style="--c:#6fa8ff"><b>NestJS gateway</b><span>Validates every upstream response</span><div class="layer-more"><div><p>The storefront only talks to the gateway. A malformed upstream response is stopped here instead of breaking the page.</p><code>products/SKU-40211  <i>✓ schema valid</i></code></div></div></li>
+                <li data-z="2" tabindex="0" style="--c:#19d3c5"><b>Medusa + Strapi</b><span>Commerce and content</span><div class="layer-more"><div><p>Medusa holds price, variants and stock. Strapi holds the photos and the copy.</p><code>SKU-40211  size M  ₪1,899  stock 14</code></div></div></li>
+                <li data-z="1" tabindex="0" style="--c:#a78bfa"><b>Staging and idempotent sync</b><span>Safe to re-run, thousands of SKUs</span><div class="layer-more"><div><p>Rows land in staging first, and only real changes are written. Running the same file twice changes nothing.</p><code>upsert SKU-40211  <i>1 updated, 0 duplicates</i></code></div></div></li>
+                <li data-z="0" tabindex="0" style="--c:#f5b301"><b>ERP catalog export</b><span>The source of truth for the catalog</span><div class="layer-more"><div><p>The ERP exports the catalog. That export is the source of truth.</p><code>SKU-40211;Full-face helmet;M;1899.00;14</code></div></div></li>
+              </ol>
+            </div>
+            <div class="axo-stage" aria-hidden="true">
+              <div class="axo-scene">
+                <div class="plane p-erp" data-z="0" style="--z:0"><span>ERP catalog export</span></div>
+                <div class="plane p-sync" data-z="1" style="--z:1"><span>Staging and idempotent sync</span></div>
+                <div class="plane p-cms" data-z="2" style="--z:2"><span>Medusa + Strapi</span></div>
+                <div class="plane p-gw" data-z="3" style="--z:3"><span>NestJS gateway</span></div>
+                <div class="plane p-web" data-z="4" style="--z:4"><img src="assets/shots/metro-desktop.jpg" alt=""></div>
+                <i class="packet" style="--x:22%;--y:30%;--d:0s"></i>
+                <i class="packet" style="--x:58%;--y:62%;--d:.8s"></i>
+                <i class="packet" style="--x:78%;--y:24%;--d:1.6s"></i>
+                <i class="packet" style="--x:40%;--y:78%;--d:2.4s"></i>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Laufer -->
+        <article class="case case-laufer" id="p-laufer" style="--ai:6;--be:5" aria-labelledby="c4">
+          <div class="case-head">
+            <div>
+              <p class="client"><span class="swatch" style="--c:#4b3cff"></span>Laufer Group, VIP airport services</p>
+              <h3 id="c4">A booking portal that starts from your flight number</h3>
+            </div>
+            <a class="live" href="https://laufer-vip.online/" target="_blank" rel="noopener">Open laufer-vip.online</a>
+          </div>
+
+          <div class="case-media">
+            <figure class="browser">
+              <div class="chrome"><i></i><i></i><i></i><span class="url">laufer-vip.online</span></div>
+              <div class="viewport"><img src="assets/shots/laufer-desktop.jpg" alt="Laufer VIP booking portal, step one: flight details" loading="lazy"></div>
+            </figure>
+            <figure class="iphone phone-float" style="--sb:#000;--sbt:#fff"><div class="screen"><div class="status"><span>9:41</span><svg viewBox="0 0 54 12" aria-hidden="true"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="6" width="3" height="6" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/><rect x="25" y="1" width="23" height="10" rx="3" fill="none" stroke="currentColor" stroke-width="1.2"/><rect x="27" y="3" width="17" height="6" rx="1.5"/><rect x="49.5" y="4" width="2" height="4" rx="1"/></svg></div><img src="assets/shots/laufer-mobile.jpg" alt="Laufer VIP booking portal on a phone" loading="lazy"></div></figure>
+          </div>
+
+          <div class="case-body">
+            <div class="case-text">
+              <p class="lede">Laufer's new VIP booking portal, built at Moveo. A traveler enters a flight number and date, the portal looks the flight up, and a guided flow takes them from service choice to payment.</p>
+              <ul class="points">
+                <li><strong>Flight lookup first</strong>, with a manual-details fallback when no flight is found.</li>
+                <li><strong>An 8-step booking flow</strong> covering service details, packages, add-ons, transportation, passengers, summary and payment.</li>
+                <li><strong>Built to be accessible</strong>, with screen-reader progress announcements at every step.</li>
+              </ul>
+            </div>
+            <dl class="facts-card">
+              <div><dt>Client</dt><dd>Laufer Group</dd></div>
+              <div><dt>Flow</dt><dd>8 steps, flight to payment</dd></div>
+              <div><dt>Built at</dt><dd>Moveo Group</dd></div>
+            </dl>
+          </div>
+
+          <div class="diagram" aria-label="The booking steps">
+            <p class="diagram-title">The booking flow</p>
+            <ol class="steps">
+              <li>Flight details</li>
+              <li>Service details</li>
+              <li>Service package</li>
+              <li>Additional services</li>
+              <li>Transportation</li>
+              <li>Passengers</li>
+              <li>Order summary</li>
+              <li>Payment</li>
+            </ol>
+          </div>
+        </article>
+
+        <!-- Axo: study app -->
+        <article class="case case-axo" id="p-axo" style="--ai:2;--be:6" aria-labelledby="c5">
+          <div class="case-head">
+            <div>
+              <p class="client"><img class="client-icon" src="assets/axo/icon.png" alt="">Axo: AI Dev Exam Coach, my own iPhone app</p>
+              <h3 id="c5">I built an iPhone app to study for the Claude certification</h3>
+            </div>
+            <img class="axo-wave" src="assets/axo/axo-happy.svg" alt="Axo the axolotl, the app's mascot">
+          </div>
+
+          <div class="case-media axo-gallery" role="list" aria-label="Axo App Store screens">
+            <figure role="listitem"><img src="assets/axo/screens/01_path.jpg" alt="One lily pad at a time: the learning path, covering all 24 exam skills" loading="lazy"></figure>
+            <figure role="listitem"><img src="assets/axo/screens/02_teach.jpg" alt="Learn in Hebrew or English, one plain-language idea at a time" loading="lazy"></figure>
+            <figure role="listitem"><img src="assets/axo/screens/03_question.jpg" alt="Practise exam-style questions, with a clear why" loading="lazy"></figure>
+            <figure role="listitem"><img src="assets/axo/screens/05_mock.jpg" alt="Rehearse the full exam: 70 questions, 120 minutes, a score out of 1,000" loading="lazy"></figure>
+            <figure role="listitem"><img src="assets/axo/screens/10_scores.jpg" alt="Watch your mock exam score climb toward the pass line" loading="lazy"></figure>
+          </div>
+
+          <div class="case-body">
+            <div class="case-text">
+              <p class="lede">Axo turns the Claude Certified Developer – Foundations exam into bite-sized lessons, with Axo the axolotl as a study buddy. It starts from zero, covers all 8 exam domains, and ends with a full mock exam.</p>
+              <ul class="points">
+                <li><strong>395 bite-sized steps</strong>, 108 reference cards, 222 practice exercises and 216 exam-style questions, all original.</li>
+                <li><strong>Six exercise types</strong>, XP, streaks, hearts, spaced-repetition review of mistakes, and a weekly league between learner profiles.</li>
+                <li><strong>Mock exam:</strong> 70 questions weighted by the exam blueprint, a 120-minute timer and an estimated score out of 1,000.</li>
+                <li><strong>Hebrew or English</strong> per profile. Hebrew lessons read right to left, while questions stay in English like the real exam.</li>
+                <li><strong>Native SwiftUI</strong> with a home-screen widget and an iPhone Duo layout. Axo is drawn natively, with blinks, gill sway and breathing.</li>
+              </ul>
+            </div>
+            <dl class="facts-card">
+              <div><dt>Platform</dt><dd>iPhone and iPhone Duo, SwiftUI</dd></div>
+              <div><dt>Content</dt><dd>395 steps, 216 exam questions</dd></div>
+              <div><dt>Languages</dt><dd>Hebrew and English</dd></div>
+              <div><dt>Note</dt><dd>An independent study aid, not affiliated with Anthropic</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <!-- LineApp -->
+        <article class="case case-lineapp" id="p-lineapp" style="--ai:4;--be:3" aria-labelledby="c6">
+          <div class="case-head">
+            <div>
+              <p class="client"><span class="swatch" style="--c:#4f7cff"></span>LineApp and Studio.515, my own apps for a tattoo studio</p>
+              <h3 id="c6">Two apps, one backend and a Hebrew AI assistant</h3>
+            </div>
+          </div>
+
+          <div class="case-media la-stage">
+            <figure class="duo" aria-label="LineApp on iPhone Duo: the day calendar and the AI assistant side by side">
+              <div class="duo-frame">
+                <div class="duo-screen">
+                  <div class="duo-status" aria-hidden="true"><span>9:41</span><svg viewBox="0 0 54 12"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="6" width="3" height="6" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/><rect x="25" y="1" width="23" height="10" rx="3" fill="none" stroke="currentColor" stroke-width="1.2"/><rect x="27" y="3" width="17" height="6" rx="1.5"/><rect x="49.5" y="4" width="2" height="4" rx="1"/></svg></div>
+                  <i class="duo-cam" aria-hidden="true"></i>
+                  <img src="assets/lineapp/duo-calendar.jpg?v=3" alt="LineApp extended day view: each booking on a tinted liquid-glass card, with price and minutes in glass tiles on its edge" loading="lazy">
+                  <img src="assets/lineapp/duo-assistant.jpg?v=2" alt="LineApp AI assistant answering in Hebrew with two open slots for a large tattoo" loading="lazy">
+                  <i class="duo-crease" aria-hidden="true"></i>
+                </div>
+              </div>
+              <figcaption>LineApp on iPhone Duo</figcaption>
+            </figure>
+            <span class="la-badge b1"><i aria-hidden="true">✦</i>AI assistant that answers in Hebrew</span>
+            <span class="la-badge b2"><i aria-hidden="true">◐</i>Liquid Glass on iOS 26</span>
+          </div>
+
+          <div class="case-body">
+            <div class="case-text">
+              <p class="lede">LineApp runs the studio day to day for the staff: calendar, bookings, clients, team and analytics. Studio.515 is the customers' app. Both share one Supabase backend, and an AI assistant answers the owner's business questions in Hebrew, from the studio's own data.</p>
+              <ul class="points">
+                <li><strong>Liquid Glass on iOS 26</strong>, built with Expo SDK 58, React Native 0.88, Reanimated and Skia, fully right to left in Hebrew.</li>
+                <li><strong>One shared Supabase backend:</strong> 162 migrations, 47 pgTAP test suites, row-level security, RPCs, and edge functions for R2 uploads and push notifications.</li>
+                <li><strong>AI business assistant:</strong> the owner asks in plain Hebrew and gets the number, the reason behind it and something to do about it. It runs as the calling user, with per-shop isolation, a monthly budget metered in micro-dollars, and a golden-set eval against a real model.</li>
+                <li><strong>lineapp-os:</strong> a Claude Code operating system for both repos, with 17 commands, 11 agents, 5 hooks and 6 skills, installed and kept in sync by a plan, apply and resolve script.</li>
+                <li><strong>Spec first, in parallel:</strong> every feature starts as a written spec with visuals, and features are built side by side in separate worktrees.</li>
+              </ul>
+            </div>
+            <dl class="facts-card">
+              <div><dt>Apps</dt><dd>LineApp for staff, Studio.515 for customers</dd></div>
+              <div><dt>Backend</dt><dd>Supabase: Postgres, RLS, pgTAP, edge functions</dd></div>
+              <div><dt>AI</dt><dd>Hebrew business assistant with evals</dd></div>
+              <div><dt>Stack</dt><dd>Expo, React Native, Skia, TanStack Query, Sentry</dd></div>
+            </dl>
+          </div>
+
+          <div class="case-media axo-gallery lineapp-gallery" role="list" aria-label="More LineApp screens">
+            <figure role="listitem"><div class="bezel"><img src="assets/lineapp/calendar-dark.jpg?v=2" alt="LineApp day calendar in dark mode" loading="lazy"></div><figcaption>Dark mode</figcaption></figure>
+            <figure role="listitem"><div class="bezel"><img src="assets/lineapp/week.jpg?v=2" alt="LineApp week view with colour-coded bookings" loading="lazy"></div><figcaption>Week view</figcaption></figure>
+            <figure role="listitem"><div class="bezel"><img src="assets/lineapp/client.jpg?v=2" alt="LineApp client profile with booking history" loading="lazy"></div><figcaption>Client profile</figcaption></figure>
+            <figure role="listitem"><div class="bezel"><img src="assets/lineapp/analytics.jpg?v=2" alt="LineApp business analytics with monthly revenue" loading="lazy"></div><figcaption>Analytics</figcaption></figure>
+          </div>
+        </article>
+
+        <!-- Lumora: concept site -->
+        <article class="case case-lumora dark" id="p-lumora" style="--ai:7;--be:7" aria-labelledby="c7">
+          <div class="case-head">
+            <div>
+              <p class="client"><span class="swatch" style="--c:#6fa8ff"></span>Lumora 1, a concept site for a fictional AI model</p>
+              <h3 id="c7">A WebGL launch site where colour only comes from light</h3>
+            </div>
+            <a class="live" href="lumora/index.html" target="_blank" rel="noopener">Open the concept site</a>
+          </div>
+
+          <div class="case-media lumora-stage">
+            <figure class="browser lumora-live">
+              <div class="chrome"><i></i><i></i><i></i><span class="url">lumora / launch</span><span class="lu-live" aria-hidden="true">Live</span></div>
+              <div class="viewport">
+                <iframe src="lumora/index.html?embed" title="The Lumora 1 hero, running live: a glass lens over the headline that follows your cursor" loading="lazy" tabindex="-1"></iframe>
+              </div>
+            </figure>
+            <ul class="lumora-shots" aria-label="More sections of the concept site">
+              <li><img src="assets/lumora/context.jpg" alt="Documents flying past in 3D with depth of field, over a counter reading 1 million tokens" loading="lazy"><span>3D context, depth of field</span></li>
+              <li><img src="assets/lumora/demo.jpg" alt="The demo: the model's reasoning steps, a streamed answer and its numbered sources" loading="lazy"><span>Streaming demo</span></li>
+              <li><img src="assets/lumora/xray.jpg" alt="A lens over an answer, colouring each word by how confident the model was" loading="lazy"><span>Confidence lens</span></li>
+            </ul>
+          </div>
+
+          <div class="case-body">
+            <div class="case-text">
+              <p class="lede">Lumora is a made-up AI lab, which gave me a brief with no limits. The idea behind the design is that colour is light: the page is greyscale, and colour only appears where light does. Every interaction is written from scratch.</p>
+              <ul class="points">
+                <li><strong>A glass lens in WebGL:</strong> a fragment shader renders a glass sphere over the headline. It magnifies and inverts the type, splits it into colour at the edges, and casts a caustic. Move over the preview above.</li>
+                <li><strong>A dark chapter on how it thinks:</strong> one white beam (the prompt) hits a prism and splits into four coloured rays as you scroll. Then documents fly past with real depth of field while a counter climbs to a million tokens.</li>
+                <li><strong>Vision and agents:</strong> a beam of light scans an invoice and the extracted data writes itself out, and an agent fixes a failing test step by step, ending in a pull request.</li>
+                <li><strong>Live demo:</strong> a scripted model shows its reasoning, brings each word of the answer into focus and numbers its sources.</li>
+                <li><strong>Confidence lens:</strong> point at an answer to see each word coloured by how sure the model was, and where each claim came from.</li>
+              </ul>
+            </div>
+            <dl class="facts-card">
+              <div><dt>Type</dt><dd>Concept site, fictional brand</dd></div>
+              <div><dt>Built with</dt><dd>Canvas, WebGL and CSS, no libraries</dd></div>
+              <div><dt>Performance</dt><dd>Every animation pauses when off screen</dd></div>
+            </dl>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ============ AI TOOLKIT ============ -->
+    <section id="platform" class="ai dark" aria-labelledby="platform-h">
+      <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="ai-inner">
+        <header class="ai-head">
+          <h2 id="platform-h">AI is how I build</h2>
+          <p>Certified in Claude, and at home across the tools that matter: Claude Code, Codex, ChatGPT and Gemini. I build agents with skills, sub-agents and MCP, and I run them in parallel.</p>
+        </header>
+
+        <div class="bento">
+          <!-- Orbit of tools -->
+          <article class="tile t-orbit" aria-labelledby="orbit-h">
+            <div class="orbit" aria-hidden="true">
+              <div class="ring r2">
+                <span class="orb" style="--a:20deg"><span class="orb-chip"><svg viewBox="250 250 1906 1906" class="lg" aria-hidden="true"><g fill="#111"><path d="M1107.3 299.1c-197.999 0-373.9 127.3-435.2 315.3L650 743.5v427.9c0 21.4 11 40.4 29.4 51.4l344.5 198.515V833.3h.1v-27.9L1372.7 604c33.715-19.52 70.44-32.857 108.47-39.828L1447.6 450.3C1361 353.5 1237.1 298.5 1107.3 299.1zm0 117.5-.6.6c79.699 0 156.3 27.5 217.6 78.4-2.5 1.2-7.4 4.3-11 6.1L952.8 709.3c-18.4 10.4-29.4 30-29.4 51.4V1248l-155.1-89.4V755.8c-.1-187.099 151.601-338.9 339-339.2z" transform="rotate(0 1203 1203)"/><path d="M1107.3 299.1c-197.999 0-373.9 127.3-435.2 315.3L650 743.5v427.9c0 21.4 11 40.4 29.4 51.4l344.5 198.515V833.3h.1v-27.9L1372.7 604c33.715-19.52 70.44-32.857 108.47-39.828L1447.6 450.3C1361 353.5 1237.1 298.5 1107.3 299.1zm0 117.5-.6.6c79.699 0 156.3 27.5 217.6 78.4-2.5 1.2-7.4 4.3-11 6.1L952.8 709.3c-18.4 10.4-29.4 30-29.4 51.4V1248l-155.1-89.4V755.8c-.1-187.099 151.601-338.9 339-339.2z" transform="rotate(60 1203 1203)"/><path d="M1107.3 299.1c-197.999 0-373.9 127.3-435.2 315.3L650 743.5v427.9c0 21.4 11 40.4 29.4 51.4l344.5 198.515V833.3h.1v-27.9L1372.7 604c33.715-19.52 70.44-32.857 108.47-39.828L1447.6 450.3C1361 353.5 1237.1 298.5 1107.3 299.1zm0 117.5-.6.6c79.699 0 156.3 27.5 217.6 78.4-2.5 1.2-7.4 4.3-11 6.1L952.8 709.3c-18.4 10.4-29.4 30-29.4 51.4V1248l-155.1-89.4V755.8c-.1-187.099 151.601-338.9 339-339.2z" transform="rotate(120 1203 1203)"/><path d="M1107.3 299.1c-197.999 0-373.9 127.3-435.2 315.3L650 743.5v427.9c0 21.4 11 40.4 29.4 51.4l344.5 198.515V833.3h.1v-27.9L1372.7 604c33.715-19.52 70.44-32.857 108.47-39.828L1447.6 450.3C1361 353.5 1237.1 298.5 1107.3 299.1zm0 117.5-.6.6c79.699 0 156.3 27.5 217.6 78.4-2.5 1.2-7.4 4.3-11 6.1L952.8 709.3c-18.4 10.4-29.4 30-29.4 51.4V1248l-155.1-89.4V755.8c-.1-187.099 151.601-338.9 339-339.2z" transform="rotate(180 1203 1203)"/><path d="M1107.3 299.1c-197.999 0-373.9 127.3-435.2 315.3L650 743.5v427.9c0 21.4 11 40.4 29.4 51.4l344.5 198.515V833.3h.1v-27.9L1372.7 604c33.715-19.52 70.44-32.857 108.47-39.828L1447.6 450.3C1361 353.5 1237.1 298.5 1107.3 299.1zm0 117.5-.6.6c79.699 0 156.3 27.5 217.6 78.4-2.5 1.2-7.4 4.3-11 6.1L952.8 709.3c-18.4 10.4-29.4 30-29.4 51.4V1248l-155.1-89.4V755.8c-.1-187.099 151.601-338.9 339-339.2z" transform="rotate(240 1203 1203)"/><path d="M1107.3 299.1c-197.999 0-373.9 127.3-435.2 315.3L650 743.5v427.9c0 21.4 11 40.4 29.4 51.4l344.5 198.515V833.3h.1v-27.9L1372.7 604c33.715-19.52 70.44-32.857 108.47-39.828L1447.6 450.3C1361 353.5 1237.1 298.5 1107.3 299.1zm0 117.5-.6.6c79.699 0 156.3 27.5 217.6 78.4-2.5 1.2-7.4 4.3-11 6.1L952.8 709.3c-18.4 10.4-29.4 30-29.4 51.4V1248l-155.1-89.4V755.8c-.1-187.099 151.601-338.9 339-339.2z" transform="rotate(300 1203 1203)"/></g></svg></span></span>
+                <span class="orb" style="--a:110deg"><span class="orb-chip"><svg viewBox="0 0 24 24" class="lg" aria-hidden="true"><defs><linearGradient id="gm-1" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#1C7DFF"/><stop offset=".55" stop-color="#8E75B2"/><stop offset="1" stop-color="#E86A6A"/></linearGradient></defs><path fill="url(#gm-1)" d="M11.04 19.32Q12 21.51 12 24q0-2.49.93-4.68.96-2.19 2.58-3.81t3.81-2.55Q21.51 12 24 12q-2.49 0-4.68-.93a12.3 12.3 0 0 1-3.81-2.58 12.3 12.3 0 0 1-2.58-3.81Q12 2.49 12 0q0 2.49-.96 4.68-.93 2.19-2.55 3.81a12.3 12.3 0 0 1-3.81 2.58Q2.49 12 0 12q2.49 0 4.68.96 2.19.93 3.81 2.55t2.55 3.81"/></svg></span></span>
+                <span class="orb" style="--a:200deg"><span class="orb-chip"><svg viewBox="250 250 1906 1906" class="lg" aria-hidden="true"><g fill="#111"><path d="M1107.3 299.1c-197.999 0-373.9 127.3-435.2 315.3L650 743.5v427.9c0 21.4 11 40.4 29.4 51.4l344.5 198.515V833.3h.1v-27.9L1372.7 604c33.715-19.52 70.44-32.857 108.47-39.828L1447.6 450.3C1361 353.5 1237.1 298.5 1107.3 299.1zm0 117.5-.6.6c79.699 0 156.3 27.5 217.6 78.4-2.5 1.2-7.4 4.3-11 6.1L952.8 709.3c-18.4 10.4-29.4 30-29.4 51.4V1248l-155.1-89.4V755.8c-.1-187.099 151.601-338.9 339-339.2z" transform="rotate(0 1203 1203)"/><path d="M1107.3 299.1c-197.999 0-373.9 127.3-435.2 315.3L650 743.5v427.9c0 21.4 11 40.4 29.4 51.4l344.5 198.515V833.3h.1v-27.9L1372.7 604c33.715-19.52 70.44-32.857 108.47-39.828L1447.6 450.3C1361 353.5 1237.1 298.5 1107.3 299.1zm0 117.5-.6.6c79.699 0 156.3 27.5 217.6 78.4-2.5 1.2-7.4 4.3-11 6.1L952.8 709.3c-18.4 10.4-29.4 30-29.4 51.4V1248l-155.1-89.4V755.8c-.1-187.099 151.601-338.9 339-339.2z" transform="rotate(60 1203 1203)"/><path d="M1107.3 299.1c-197.999 0-373.9 127.3-435.2 315.3L650 743.5v427.9c0 21.4 11 40.4 29.4 51.4l344.5 198.515V833.3h.1v-27.9L1372.7 604c33.715-19.52 70.44-32.857 108.47-39.828L1447.6 450.3C1361 353.5 1237.1 298.5 1107.3 299.1zm0 117.5-.6.6c79.699 0 156.3 27.5 217.6 78.4-2.5 1.2-7.4 4.3-11 6.1L952.8 709.3c-18.4 10.4-29.4 30-29.4 51.4V1248l-155.1-89.4V755.8c-.1-187.099 151.601-338.9 339-339.2z" transform="rotate(120 1203 1203)"/><path d="M1107.3 299.1c-197.999 0-373.9 127.3-435.2 315.3L650 743.5v427.9c0 21.4 11 40.4 29.4 51.4l344.5 198.515V833.3h.1v-27.9L1372.7 604c33.715-19.52 70.44-32.857 108.47-39.828L1447.6 450.3C1361 353.5 1237.1 298.5 1107.3 299.1zm0 117.5-.6.6c79.699 0 156.3 27.5 217.6 78.4-2.5 1.2-7.4 4.3-11 6.1L952.8 709.3c-18.4 10.4-29.4 30-29.4 51.4V1248l-155.1-89.4V755.8c-.1-187.099 151.601-338.9 339-339.2z" transform="rotate(180 1203 1203)"/><path d="M1107.3 299.1c-197.999 0-373.9 127.3-435.2 315.3L650 743.5v427.9c0 21.4 11 40.4 29.4 51.4l344.5 198.515V833.3h.1v-27.9L1372.7 604c33.715-19.52 70.44-32.857 108.47-39.828L1447.6 450.3C1361 353.5 1237.1 298.5 1107.3 299.1zm0 117.5-.6.6c79.699 0 156.3 27.5 217.6 78.4-2.5 1.2-7.4 4.3-11 6.1L952.8 709.3c-18.4 10.4-29.4 30-29.4 51.4V1248l-155.1-89.4V755.8c-.1-187.099 151.601-338.9 339-339.2z" transform="rotate(240 1203 1203)"/><path d="M1107.3 299.1c-197.999 0-373.9 127.3-435.2 315.3L650 743.5v427.9c0 21.4 11 40.4 29.4 51.4l344.5 198.515V833.3h.1v-27.9L1372.7 604c33.715-19.52 70.44-32.857 108.47-39.828L1447.6 450.3C1361 353.5 1237.1 298.5 1107.3 299.1zm0 117.5-.6.6c79.699 0 156.3 27.5 217.6 78.4-2.5 1.2-7.4 4.3-11 6.1L952.8 709.3c-18.4 10.4-29.4 30-29.4 51.4V1248l-155.1-89.4V755.8c-.1-187.099 151.601-338.9 339-339.2z" transform="rotate(300 1203 1203)"/></g></svg><em>&lt;/&gt;</em></span></span>
+                <span class="orb" style="--a:290deg"><span class="orb-chip"><svg viewBox="0 0 24 24" class="lg" aria-hidden="true"><path fill="#111" d="M13.85 0a4.16 4.16 0 0 0-2.95 1.217L1.456 10.66a.835.835 0 0 0 0 1.18.835.835 0 0 0 1.18 0l9.442-9.442a2.49 2.49 0 0 1 3.541 0 2.49 2.49 0 0 1 0 3.541L8.59 12.97l-.1.1a.835.835 0 0 0 0 1.18.835.835 0 0 0 1.18 0l.1-.098 7.03-7.034a2.49 2.49 0 0 1 3.542 0l.049.05a2.49 2.49 0 0 1 0 3.54l-8.54 8.54a1.96 1.96 0 0 0 0 2.755l1.753 1.753a.835.835 0 0 0 1.18 0 .835.835 0 0 0 0-1.18l-1.753-1.753a.266.266 0 0 1 0-.394l8.54-8.54a4.185 4.185 0 0 0 0-5.9l-.05-.05a4.16 4.16 0 0 0-2.95-1.218c-.2 0-.401.02-.6.048a4.17 4.17 0 0 0-1.17-3.552A4.16 4.16 0 0 0 13.85 0m0 3.333a.84.84 0 0 0-.59.245L6.275 10.56a4.186 4.186 0 0 0 0 5.902 4.186 4.186 0 0 0 5.902 0L19.16 9.48a.835.835 0 0 0 0-1.18.835.835 0 0 0-1.18 0l-6.985 6.984a2.49 2.49 0 0 1-3.54 0 2.49 2.49 0 0 1 0-3.54l6.983-6.985a.835.835 0 0 0 0-1.18.84.84 0 0 0-.59-.245"/></svg></span></span>
+              </div>
+              <div class="ring r1">
+                <span class="orb" style="--a:-30deg"><span class="orb-chip big"><svg viewBox="0 0 24 24" class="lg" aria-hidden="true"><path fill="#D97757" d="m4.7144 15.9555 4.7174-2.6471.079-.2307-.079-.1275h-.2307l-.7893-.0486-2.6956-.0729-2.3375-.0971-2.2646-.1214-.5707-.1215-.5343-.7042.0546-.3522.4797-.3218.686.0608 1.5179.1032 2.2767.1578 1.6514.0972 2.4468.255h.3886l.0546-.1579-.1336-.0971-.1032-.0972L6.973 9.8356l-2.55-1.6879-1.3356-.9714-.7225-.4918-.3643-.4614-.1578-1.0078.6557-.7225.8803.0607.2246.0607.8925.686 1.9064 1.4754 2.4893 1.8336.3643.3035.1457-.1032.0182-.0728-.164-.2733-1.3539-2.4467-1.445-2.4893-.6435-1.032-.17-.6194c-.0607-.255-.1032-.4674-.1032-.7285L6.287.1335 6.6997 0l.9957.1336.419.3642.6192 1.4147 1.0018 2.2282 1.5543 3.0296.4553.8985.2429.8318.091.255h.1579v-.1457l.1275-1.706.2368-2.0947.2307-2.6957.0789-.7589.3764-.9107.7468-.4918.5828.2793.4797.686-.0668.4433-.2853 1.8517-.5586 2.9021-.3643 1.9429h.2125l.2429-.2429.9835-1.3053 1.6514-2.0643.7286-.8196.85-.9046.5464-.4311h1.0321l.759 1.1293-.34 1.1657-1.0625 1.3478-.8804 1.1414-1.2628 1.7-.7893 1.36.0729.1093.1882-.0183 2.8535-.607 1.5421-.2794 1.8396-.3157.8318.3886.091.3946-.3278.8075-1.967.4857-2.3072.4614-3.4364.8136-.0425.0304.0486.0607 1.5482.1457.6618.0364h1.621l3.0175.2247.7892.522.4736.6376-.079.4857-1.2142.6193-1.6393-.3886-3.825-.9107-1.3113-.3279h-.1822v.1093l1.0929 1.0686 2.0035 1.8092 2.5075 2.3314.1275.5768-.3218.4554-.34-.0486-2.2039-1.6575-.85-.7468-1.9246-1.621h-.1275v.17l.4432.6496 2.3436 3.5214.1214 1.0807-.17.3521-.6071.2125-.6679-.1214-1.3721-1.9246L14.38 17.959l-1.1414-1.9428-.1397.079-.674 7.2552-.3156.3703-.7286.2793-.6071-.4614-.3218-.7468.3218-1.4753.3886-1.9246.3157-1.53.2853-1.9004.17-.6314-.0121-.0425-.1397.0182-1.4328 1.9672-2.1796 2.9446-1.7243 1.8456-.4128.164-.7164-.3704.0667-.6618.4008-.5889 2.386-3.0357 1.4389-1.882.929-1.0868-.0062-.1579h-.0546l-6.3385 4.1164-1.1293.1457-.4857-.4554.0608-.7467.2307-.2429 1.9064-1.3114Z"/></svg></span></span>
+                <span class="orb" style="--a:150deg"><span class="orb-chip big"><svg viewBox="0 0 24 24" class="lg" aria-hidden="true"><path fill="#D97757" d="M21 10.5h3v3h-3v3h-1.5v3H18v-3h-1.5v3H15v-3H9v3H7.5v-3H6v3H4.5v-3H3v-3H0v-3h3v-6h18Zm-15 0h1.5v-3H6Zm10.5 0H18v-3h-1.5z"/></svg></span></span>
+              </div>
+              <div class="core"><span>TA</span></div>
+            </div>
+            <div class="tile-copy">
+              <h3 id="orbit-h">My daily toolkit</h3>
+              <ul class="tools">
+                <li><svg viewBox="0 0 24 24" class="lg" aria-hidden="true"><path fill="#D97757" d="M21 10.5h3v3h-3v3h-1.5v3H18v-3h-1.5v3H15v-3H9v3H7.5v-3H6v3H4.5v-3H3v-3H0v-3h3v-6h18Zm-15 0h1.5v-3H6Zm10.5 0H18v-3h-1.5z"/></svg><b>Claude Code</b><span>My main coding agent: skills, sub-agents and hooks</span></li>
+                <li><svg viewBox="0 0 24 24" class="lg" aria-hidden="true"><path fill="#D97757" d="m4.7144 15.9555 4.7174-2.6471.079-.2307-.079-.1275h-.2307l-.7893-.0486-2.6956-.0729-2.3375-.0971-2.2646-.1214-.5707-.1215-.5343-.7042.0546-.3522.4797-.3218.686.0608 1.5179.1032 2.2767.1578 1.6514.0972 2.4468.255h.3886l.0546-.1579-.1336-.0971-.1032-.0972L6.973 9.8356l-2.55-1.6879-1.3356-.9714-.7225-.4918-.3643-.4614-.1578-1.0078.6557-.7225.8803.0607.2246.0607.8925.686 1.9064 1.4754 2.4893 1.8336.3643.3035.1457-.1032.0182-.0728-.164-.2733-1.3539-2.4467-1.445-2.4893-.6435-1.032-.17-.6194c-.0607-.255-.1032-.4674-.1032-.7285L6.287.1335 6.6997 0l.9957.1336.419.3642.6192 1.4147 1.0018 2.2282 1.5543 3.0296.4553.8985.2429.8318.091.255h.1579v-.1457l.1275-1.706.2368-2.0947.2307-2.6957.0789-.7589.3764-.9107.7468-.4918.5828.2793.4797.686-.0668.4433-.2853 1.8517-.5586 2.9021-.3643 1.9429h.2125l.2429-.2429.9835-1.3053 1.6514-2.0643.7286-.8196.85-.9046.5464-.4311h1.0321l.759 1.1293-.34 1.1657-1.0625 1.3478-.8804 1.1414-1.2628 1.7-.7893 1.36.0729.1093.1882-.0183 2.8535-.607 1.5421-.2794 1.8396-.3157.8318.3886.091.3946-.3278.8075-1.967.4857-2.3072.4614-3.4364.8136-.0425.0304.0486.0607 1.5482.1457.6618.0364h1.621l3.0175.2247.7892.522.4736.6376-.079.4857-1.2142.6193-1.6393-.3886-3.825-.9107-1.3113-.3279h-.1822v.1093l1.0929 1.0686 2.0035 1.8092 2.5075 2.3314.1275.5768-.3218.4554-.34-.0486-2.2039-1.6575-.85-.7468-1.9246-1.621h-.1275v.17l.4432.6496 2.3436 3.5214.1214 1.0807-.17.3521-.6071.2125-.6679-.1214-1.3721-1.9246L14.38 17.959l-1.1414-1.9428-.1397.079-.674 7.2552-.3156.3703-.7286.2793-.6071-.4614-.3218-.7468.3218-1.4753.3886-1.9246.3157-1.53.2853-1.9004.17-.6314-.0121-.0425-.1397.0182-1.4328 1.9672-2.1796 2.9446-1.7243 1.8456-.4128.164-.7164-.3704.0667-.6618.4008-.5889 2.386-3.0357 1.4389-1.882.929-1.0868-.0062-.1579h-.0546l-6.3385 4.1164-1.1293.1457-.4857-.4554.0608-.7467.2307-.2429 1.9064-1.3114Z"/></svg><b>Claude</b><span>Certified developer, Foundations</span></li>
+                <li><svg viewBox="250 250 1906 1906" class="lg" aria-hidden="true"><g fill="#111"><path d="M1107.3 299.1c-197.999 0-373.9 127.3-435.2 315.3L650 743.5v427.9c0 21.4 11 40.4 29.4 51.4l344.5 198.515V833.3h.1v-27.9L1372.7 604c33.715-19.52 70.44-32.857 108.47-39.828L1447.6 450.3C1361 353.5 1237.1 298.5 1107.3 299.1zm0 117.5-.6.6c79.699 0 156.3 27.5 217.6 78.4-2.5 1.2-7.4 4.3-11 6.1L952.8 709.3c-18.4 10.4-29.4 30-29.4 51.4V1248l-155.1-89.4V755.8c-.1-187.099 151.601-338.9 339-339.2z" transform="rotate(0 1203 1203)"/><path d="M1107.3 299.1c-197.999 0-373.9 127.3-435.2 315.3L650 743.5v427.9c0 21.4 11 40.4 29.4 51.4l344.5 198.515V833.3h.1v-27.9L1372.7 604c33.715-19.52 70.44-32.857 108.47-39.828L1447.6 450.3C1361 353.5 1237.1 298.5 1107.3 299.1zm0 117.5-.6.6c79.699 0 156.3 27.5 217.6 78.4-2.5 1.2-7.4 4.3-11 6.1L952.8 709.3c-18.4 10.4-29.4 30-29.4 51.4V1248l-155.1-89.4V755.8c-.1-187.099 151.601-338.9 339-339.2z" transform="rotate(60 1203 1203)"/><path d="M1107.3 299.1c-197.999 0-373.9 127.3-435.2 315.3L650 743.5v427.9c0 21.4 11 40.4 29.4 51.4l344.5 198.515V833.3h.1v-27.9L1372.7 604c33.715-19.52 70.44-32.857 108.47-39.828L1447.6 450.3C1361 353.5 1237.1 298.5 1107.3 299.1zm0 117.5-.6.6c79.699 0 156.3 27.5 217.6 78.4-2.5 1.2-7.4 4.3-11 6.1L952.8 709.3c-18.4 10.4-29.4 30-29.4 51.4V1248l-155.1-89.4V755.8c-.1-187.099 151.601-338.9 339-339.2z" transform="rotate(120 1203 1203)"/><path d="M1107.3 299.1c-197.999 0-373.9 127.3-435.2 315.3L650 743.5v427.9c0 21.4 11 40.4 29.4 51.4l344.5 198.515V833.3h.1v-27.9L1372.7 604c33.715-19.52 70.44-32.857 108.47-39.828L1447.6 450.3C1361 353.5 1237.1 298.5 1107.3 299.1zm0 117.5-.6.6c79.699 0 156.3 27.5 217.6 78.4-2.5 1.2-7.4 4.3-11 6.1L952.8 709.3c-18.4 10.4-29.4 30-29.4 51.4V1248l-155.1-89.4V755.8c-.1-187.099 151.601-338.9 339-339.2z" transform="rotate(180 1203 1203)"/><path d="M1107.3 299.1c-197.999 0-373.9 127.3-435.2 315.3L650 743.5v427.9c0 21.4 11 40.4 29.4 51.4l344.5 198.515V833.3h.1v-27.9L1372.7 604c33.715-19.52 70.44-32.857 108.47-39.828L1447.6 450.3C1361 353.5 1237.1 298.5 1107.3 299.1zm0 117.5-.6.6c79.699 0 156.3 27.5 217.6 78.4-2.5 1.2-7.4 4.3-11 6.1L952.8 709.3c-18.4 10.4-29.4 30-29.4 51.4V1248l-155.1-89.4V755.8c-.1-187.099 151.601-338.9 339-339.2z" transform="rotate(240 1203 1203)"/><path d="M1107.3 299.1c-197.999 0-373.9 127.3-435.2 315.3L650 743.5v427.9c0 21.4 11 40.4 29.4 51.4l344.5 198.515V833.3h.1v-27.9L1372.7 604c33.715-19.52 70.44-32.857 108.47-39.828L1447.6 450.3C1361 353.5 1237.1 298.5 1107.3 299.1zm0 117.5-.6.6c79.699 0 156.3 27.5 217.6 78.4-2.5 1.2-7.4 4.3-11 6.1L952.8 709.3c-18.4 10.4-29.4 30-29.4 51.4V1248l-155.1-89.4V755.8c-.1-187.099 151.601-338.9 339-339.2z" transform="rotate(300 1203 1203)"/></g></svg><b>Codex</b><span>A second coding agent for parallel tasks and reviews</span></li>
+                <li><svg viewBox="250 250 1906 1906" class="lg" aria-hidden="true"><g fill="#111"><path d="M1107.3 299.1c-197.999 0-373.9 127.3-435.2 315.3L650 743.5v427.9c0 21.4 11 40.4 29.4 51.4l344.5 198.515V833.3h.1v-27.9L1372.7 604c33.715-19.52 70.44-32.857 108.47-39.828L1447.6 450.3C1361 353.5 1237.1 298.5 1107.3 299.1zm0 117.5-.6.6c79.699 0 156.3 27.5 217.6 78.4-2.5 1.2-7.4 4.3-11 6.1L952.8 709.3c-18.4 10.4-29.4 30-29.4 51.4V1248l-155.1-89.4V755.8c-.1-187.099 151.601-338.9 339-339.2z" transform="rotate(0 1203 1203)"/><path d="M1107.3 299.1c-197.999 0-373.9 127.3-435.2 315.3L650 743.5v427.9c0 21.4 11 40.4 29.4 51.4l344.5 198.515V833.3h.1v-27.9L1372.7 604c33.715-19.52 70.44-32.857 108.47-39.828L1447.6 450.3C1361 353.5 1237.1 298.5 1107.3 299.1zm0 117.5-.6.6c79.699 0 156.3 27.5 217.6 78.4-2.5 1.2-7.4 4.3-11 6.1L952.8 709.3c-18.4 10.4-29.4 30-29.4 51.4V1248l-155.1-89.4V755.8c-.1-187.099 151.601-338.9 339-339.2z" transform="rotate(60 1203 1203)"/><path d="M1107.3 299.1c-197.999 0-373.9 127.3-435.2 315.3L650 743.5v427.9c0 21.4 11 40.4 29.4 51.4l344.5 198.515V833.3h.1v-27.9L1372.7 604c33.715-19.52 70.44-32.857 108.47-39.828L1447.6 450.3C1361 353.5 1237.1 298.5 1107.3 299.1zm0 117.5-.6.6c79.699 0 156.3 27.5 217.6 78.4-2.5 1.2-7.4 4.3-11 6.1L952.8 709.3c-18.4 10.4-29.4 30-29.4 51.4V1248l-155.1-89.4V755.8c-.1-187.099 151.601-338.9 339-339.2z" transform="rotate(120 1203 1203)"/><path d="M1107.3 299.1c-197.999 0-373.9 127.3-435.2 315.3L650 743.5v427.9c0 21.4 11 40.4 29.4 51.4l344.5 198.515V833.3h.1v-27.9L1372.7 604c33.715-19.52 70.44-32.857 108.47-39.828L1447.6 450.3C1361 353.5 1237.1 298.5 1107.3 299.1zm0 117.5-.6.6c79.699 0 156.3 27.5 217.6 78.4-2.5 1.2-7.4 4.3-11 6.1L952.8 709.3c-18.4 10.4-29.4 30-29.4 51.4V1248l-155.1-89.4V755.8c-.1-187.099 151.601-338.9 339-339.2z" transform="rotate(180 1203 1203)"/><path d="M1107.3 299.1c-197.999 0-373.9 127.3-435.2 315.3L650 743.5v427.9c0 21.4 11 40.4 29.4 51.4l344.5 198.515V833.3h.1v-27.9L1372.7 604c33.715-19.52 70.44-32.857 108.47-39.828L1447.6 450.3C1361 353.5 1237.1 298.5 1107.3 299.1zm0 117.5-.6.6c79.699 0 156.3 27.5 217.6 78.4-2.5 1.2-7.4 4.3-11 6.1L952.8 709.3c-18.4 10.4-29.4 30-29.4 51.4V1248l-155.1-89.4V755.8c-.1-187.099 151.601-338.9 339-339.2z" transform="rotate(240 1203 1203)"/><path d="M1107.3 299.1c-197.999 0-373.9 127.3-435.2 315.3L650 743.5v427.9c0 21.4 11 40.4 29.4 51.4l344.5 198.515V833.3h.1v-27.9L1372.7 604c33.715-19.52 70.44-32.857 108.47-39.828L1447.6 450.3C1361 353.5 1237.1 298.5 1107.3 299.1zm0 117.5-.6.6c79.699 0 156.3 27.5 217.6 78.4-2.5 1.2-7.4 4.3-11 6.1L952.8 709.3c-18.4 10.4-29.4 30-29.4 51.4V1248l-155.1-89.4V755.8c-.1-187.099 151.601-338.9 339-339.2z" transform="rotate(300 1203 1203)"/></g></svg><b>ChatGPT and the OpenAI API</b><span>GPT runs the freesbe.com Smart Search</span></li>
+                <li><svg viewBox="0 0 24 24" class="lg" aria-hidden="true"><defs><linearGradient id="gm-10" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#1C7DFF"/><stop offset=".55" stop-color="#8E75B2"/><stop offset="1" stop-color="#E86A6A"/></linearGradient></defs><path fill="url(#gm-10)" d="M11.04 19.32Q12 21.51 12 24q0-2.49.93-4.68.96-2.19 2.58-3.81t3.81-2.55Q21.51 12 24 12q-2.49 0-4.68-.93a12.3 12.3 0 0 1-3.81-2.58 12.3 12.3 0 0 1-2.58-3.81Q12 2.49 12 0q0 2.49-.96 4.68-.93 2.19-2.55 3.81a12.3 12.3 0 0 1-3.81 2.58Q2.49 12 0 12q2.49 0 4.68.96 2.19.93 3.81 2.55t2.55 3.81"/></svg><b>Gemini</b><span>Part of how I compare models and answers</span></li>
+                <li><svg viewBox="0 0 24 24" class="lg" aria-hidden="true"><path fill="#111" d="M13.85 0a4.16 4.16 0 0 0-2.95 1.217L1.456 10.66a.835.835 0 0 0 0 1.18.835.835 0 0 0 1.18 0l9.442-9.442a2.49 2.49 0 0 1 3.541 0 2.49 2.49 0 0 1 0 3.541L8.59 12.97l-.1.1a.835.835 0 0 0 0 1.18.835.835 0 0 0 1.18 0l.1-.098 7.03-7.034a2.49 2.49 0 0 1 3.542 0l.049.05a2.49 2.49 0 0 1 0 3.54l-8.54 8.54a1.96 1.96 0 0 0 0 2.755l1.753 1.753a.835.835 0 0 0 1.18 0 .835.835 0 0 0 0-1.18l-1.753-1.753a.266.266 0 0 1 0-.394l8.54-8.54a4.185 4.185 0 0 0 0-5.9l-.05-.05a4.16 4.16 0 0 0-2.95-1.218c-.2 0-.401.02-.6.048a4.17 4.17 0 0 0-1.17-3.552A4.16 4.16 0 0 0 13.85 0m0 3.333a.84.84 0 0 0-.59.245L6.275 10.56a4.186 4.186 0 0 0 0 5.902 4.186 4.186 0 0 0 5.902 0L19.16 9.48a.835.835 0 0 0 0-1.18.835.835 0 0 0-1.18 0l-6.985 6.984a2.49 2.49 0 0 1-3.54 0 2.49 2.49 0 0 1 0-3.54l6.983-6.985a.835.835 0 0 0 0-1.18.84.84 0 0 0-.59-.245"/></svg><b>MCP</b><span>Our specs, tickets and repos as agent tools</span></li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Certification -->
+          <article class="tile t-cert cert reveal" aria-labelledby="cert-h">
+            <img class="axo-peek" src="assets/axo/axo-happy.svg" alt="" aria-hidden="true">
+            <div class="cert-seal" aria-hidden="true">
+              <svg viewBox="0 0 120 120"><defs><path id="ring" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs>
+                <circle cx="60" cy="60" r="56" class="seal-bg"/>
+                <circle cx="60" cy="60" r="50" class="seal-line"/>
+                <text class="seal-ring"><textPath href="#ring">CERTIFIED DEVELOPER · FOUNDATIONS ·</textPath></text>
+                <path class="seal-check" d="M44 61 l11 11 l22 -24"/>
+              </svg>
+            </div>
+            <h3 id="cert-h">Claude Certified Developer – Foundations</h3>
+            <p>Issued by Anthropic, for building and shipping production apps and agents with the Claude API, Claude Code, custom tools and MCP servers.</p>
+            <p class="cert-axo">I also built <a href="#p-axo">Axo</a>, an iPhone app for studying for this exam.</p>
+            <a class="cert-link" href="https://www.credly.com/org/anthropic/badge/claude-certified-developer-foundations" target="_blank" rel="noopener">About this certification</a>
+          </article>
+
+          <!-- Numbers -->
+          <article class="tile t-stats" aria-label="The agent systems I've built">
+            <div class="stat"><b data-to="162">162</b><span>migrations in LineApp, built spec first</span></div>
+            <div class="stat"><b data-to="47">47</b><span>pgTAP suites the agents keep green</span></div>
+            <div class="stat"><b data-to="17">17</b><span>Claude Code commands in lineapp-os</span></div>
+            <div class="stat"><b data-to="11">11</b><span>custom agents, plus 5 hooks and 6 skills</span></div>
+          </article>
+
+          <!-- Claude Code review session -->
+          <article class="tile t-term" aria-labelledby="term-h">
+            <div class="tile-top">
+              <h3 id="term-h">Code-review agent</h3>
+              <p>A Claude Code skill with sub-agents. It checks every PR against its spec and our standards, and learns from reviewer feedback.</p>
+            </div>
+            <figure class="term" aria-label="Illustration of the code-review agent running on a pull request">
+              <div class="term-bar"><i></i><i></i><i></i><span>~/project — claude</span></div>
+              <div class="term-body" id="term" aria-hidden="true"></div>
+            </figure>
+            <p class="tile-note">Illustration. The PR, file and numbers are examples.</p>
+          </article>
+
+          <!-- Parallel workspaces -->
+          <article class="tile t-lanes" aria-labelledby="lanes-h">
+            <div class="tile-top">
+              <h3 id="lanes-h">Parallel workspaces</h3>
+              <p>Several agents at once, each in its own isolated workspace and branch. I write the specs and review what comes back.</p>
+            </div>
+            <div class="lanes-grid" id="lanes" aria-hidden="true">
+              <div class="lane"><div class="lane-head"><span class="lane-ws">workspace 1</span><span class="lane-branch">feat/eval-cases</span></div><div class="lane-status"><span class="dot"></span><span class="st">Starting</span></div><div class="lane-log"></div><div class="lane-bar"><i></i></div></div>
+              <div class="lane"><div class="lane-head"><span class="lane-ws">workspace 2</span><span class="lane-branch">fix/rate-limit</span></div><div class="lane-status"><span class="dot"></span><span class="st">Starting</span></div><div class="lane-log"></div><div class="lane-bar"><i></i></div></div>
+              <div class="lane"><div class="lane-head"><span class="lane-ws">workspace 3</span><span class="lane-branch">chore/types</span></div><div class="lane-status"><span class="dot"></span><span class="st">Starting</span></div><div class="lane-log"></div><div class="lane-bar"><i></i></div></div>
+              <div class="lane"><div class="lane-head"><span class="lane-ws">workspace 4</span><span class="lane-branch">review/pr</span></div><div class="lane-status"><span class="dot"></span><span class="st">Starting</span></div><div class="lane-log"></div><div class="lane-bar"><i></i></div></div>
+            </div>
+            <p class="tile-note">Illustration of a normal afternoon: four agents, four branches, one reviewer.</p>
+          </article>
+
+          <!-- Keeping up -->
+          <article class="tile t-keep" aria-labelledby="keep-h">
+            <div class="tile-top">
+              <h3 id="keep-h">Keeping up with a field that changes every week</h3>
+              <p>I follow AI news and product releases closely, try new tools early, and bring what holds up into how the team builds.</p>
+            </div>
+            <div class="marquee" aria-label="Topics I follow">
+              <div class="mq-row"><div class="mq-track">
+                <span><svg viewBox="0 0 24 24" class="lg" aria-hidden="true"><path fill="#D97757" d="m4.7144 15.9555 4.7174-2.6471.079-.2307-.079-.1275h-.2307l-.7893-.0486-2.6956-.0729-2.3375-.0971-2.2646-.1214-.5707-.1215-.5343-.7042.0546-.3522.4797-.3218.686.0608 1.5179.1032 2.2767.1578 1.6514.0972 2.4468.255h.3886l.0546-.1579-.1336-.0971-.1032-.0972L6.973 9.8356l-2.55-1.6879-1.3356-.9714-.7225-.4918-.3643-.4614-.1578-1.0078.6557-.7225.8803.0607.2246.0607.8925.686 1.9064 1.4754 2.4893 1.8336.3643.3035.1457-.1032.0182-.0728-.164-.2733-1.3539-2.4467-1.445-2.4893-.6435-1.032-.17-.6194c-.0607-.255-.1032-.4674-.1032-.7285L6.287.1335 6.6997 0l.9957.1336.419.3642.6192 1.4147 1.0018 2.2282 1.5543 3.0296.4553.8985.2429.8318.091.255h.1579v-.1457l.1275-1.706.2368-2.0947.2307-2.6957.0789-.7589.3764-.9107.7468-.4918.5828.2793.4797.686-.0668.4433-.2853 1.8517-.5586 2.9021-.3643 1.9429h.2125l.2429-.2429.9835-1.3053 1.6514-2.0643.7286-.8196.85-.9046.5464-.4311h1.0321l.759 1.1293-.34 1.1657-1.0625 1.3478-.8804 1.1414-1.2628 1.7-.7893 1.36.0729.1093.1882-.0183 2.8535-.607 1.5421-.2794 1.8396-.3157.8318.3886.091.3946-.3278.8075-1.967.4857-2.3072.4614-3.4364.8136-.0425.0304.0486.0607 1.5482.1457.6618.0364h1.621l3.0175.2247.7892.522.4736.6376-.079.4857-1.2142.6193-1.6393-.3886-3.825-.9107-1.3113-.3279h-.1822v.1093l1.0929 1.0686 2.0035 1.8092 2.5075 2.3314.1275.5768-.3218.4554-.34-.0486-2.2039-1.6575-.85-.7468-1.9246-1.621h-.1275v.17l.4432.6496 2.3436 3.5214.1214 1.0807-.17.3521-.6071.2125-.6679-.1214-1.3721-1.9246L14.38 17.959l-1.1414-1.9428-.1397.079-.674 7.2552-.3156.3703-.7286.2793-.6071-.4614-.3218-.7468.3218-1.4753.3886-1.9246.3157-1.53.2853-1.9004.17-.6314-.0121-.0425-.1397.0182-1.4328 1.9672-2.1796 2.9446-1.7243 1.8456-.4128.164-.7164-.3704.0667-.6618.4008-.5889 2.386-3.0357 1.4389-1.882.929-1.0868-.0062-.1579h-.0546l-6.3385 4.1164-1.1293.1457-.4857-.4554.0608-.7467.2307-.2429 1.9064-1.3114Z"/></svg>New Claude models</span><span><svg viewBox="0 0 24 24" class="lg" aria-hidden="true"><path fill="#D97757" d="M21 10.5h3v3h-3v3h-1.5v3H18v-3h-1.5v3H15v-3H9v3H7.5v-3H6v3H4.5v-3H3v-3H0v-3h3v-6h18Zm-15 0h1.5v-3H6Zm10.5 0H18v-3h-1.5z"/></svg>Claude Code skills</span><span>Sub-agents</span><span><svg viewBox="0 0 24 24" class="lg" aria-hidden="true"><path fill="#111" d="M13.85 0a4.16 4.16 0 0 0-2.95 1.217L1.456 10.66a.835.835 0 0 0 0 1.18.835.835 0 0 0 1.18 0l9.442-9.442a2.49 2.49 0 0 1 3.541 0 2.49 2.49 0 0 1 0 3.541L8.59 12.97l-.1.1a.835.835 0 0 0 0 1.18.835.835 0 0 0 1.18 0l.1-.098 7.03-7.034a2.49 2.49 0 0 1 3.542 0l.049.05a2.49 2.49 0 0 1 0 3.54l-8.54 8.54a1.96 1.96 0 0 0 0 2.755l1.753 1.753a.835.835 0 0 0 1.18 0 .835.835 0 0 0 0-1.18l-1.753-1.753a.266.266 0 0 1 0-.394l8.54-8.54a4.185 4.185 0 0 0 0-5.9l-.05-.05a4.16 4.16 0 0 0-2.95-1.218c-.2 0-.401.02-.6.048a4.17 4.17 0 0 0-1.17-3.552A4.16 4.16 0 0 0 13.85 0m0 3.333a.84.84 0 0 0-.59.245L6.275 10.56a4.186 4.186 0 0 0 0 5.902 4.186 4.186 0 0 0 5.902 0L19.16 9.48a.835.835 0 0 0 0-1.18.835.835 0 0 0-1.18 0l-6.985 6.984a2.49 2.49 0 0 1-3.54 0 2.49 2.49 0 0 1 0-3.54l6.983-6.985a.835.835 0 0 0 0-1.18.84.84 0 0 0-.59-.245"/></svg>MCP servers</span><span><svg viewBox="250 250 1906 1906" class="lg" aria-hidden="true"><g fill="#111"><path d="M1107.3 299.1c-197.999 0-373.9 127.3-435.2 315.3L650 743.5v427.9c0 21.4 11 40.4 29.4 51.4l344.5 198.515V833.3h.1v-27.9L1372.7 604c33.715-19.52 70.44-32.857 108.47-39.828L1447.6 450.3C1361 353.5 1237.1 298.5 1107.3 299.1zm0 117.5-.6.6c79.699 0 156.3 27.5 217.6 78.4-2.5 1.2-7.4 4.3-11 6.1L952.8 709.3c-18.4 10.4-29.4 30-29.4 51.4V1248l-155.1-89.4V755.8c-.1-187.099 151.601-338.9 339-339.2z" transform="rotate(0 1203 1203)"/><path d="M1107.3 299.1c-197.999 0-373.9 127.3-435.2 315.3L650 743.5v427.9c0 21.4 11 40.4 29.4 51.4l344.5 198.515V833.3h.1v-27.9L1372.7 604c33.715-19.52 70.44-32.857 108.47-39.828L1447.6 450.3C1361 353.5 1237.1 298.5 1107.3 299.1zm0 117.5-.6.6c79.699 0 156.3 27.5 217.6 78.4-2.5 1.2-7.4 4.3-11 6.1L952.8 709.3c-18.4 10.4-29.4 30-29.4 51.4V1248l-155.1-89.4V755.8c-.1-187.099 151.601-338.9 339-339.2z" transform="rotate(60 1203 1203)"/><path d="M1107.3 299.1c-197.999 0-373.9 127.3-435.2 315.3L650 743.5v427.9c0 21.4 11 40.4 29.4 51.4l344.5 198.515V833.3h.1v-27.9L1372.7 604c33.715-19.52 70.44-32.857 108.47-39.828L1447.6 450.3C1361 353.5 1237.1 298.5 1107.3 299.1zm0 117.5-.6.6c79.699 0 156.3 27.5 217.6 78.4-2.5 1.2-7.4 4.3-11 6.1L952.8 709.3c-18.4 10.4-29.4 30-29.4 51.4V1248l-155.1-89.4V755.8c-.1-187.099 151.601-338.9 339-339.2z" transform="rotate(120 1203 1203)"/><path d="M1107.3 299.1c-197.999 0-373.9 127.3-435.2 315.3L650 743.5v427.9c0 21.4 11 40.4 29.4 51.4l344.5 198.515V833.3h.1v-27.9L1372.7 604c33.715-19.52 70.44-32.857 108.47-39.828L1447.6 450.3C1361 353.5 1237.1 298.5 1107.3 299.1zm0 117.5-.6.6c79.699 0 156.3 27.5 217.6 78.4-2.5 1.2-7.4 4.3-11 6.1L952.8 709.3c-18.4 10.4-29.4 30-29.4 51.4V1248l-155.1-89.4V755.8c-.1-187.099 151.601-338.9 339-339.2z" transform="rotate(180 1203 1203)"/><path d="M1107.3 299.1c-197.999 0-373.9 127.3-435.2 315.3L650 743.5v427.9c0 21.4 11 40.4 29.4 51.4l344.5 198.515V833.3h.1v-27.9L1372.7 604c33.715-19.52 70.44-32.857 108.47-39.828L1447.6 450.3C1361 353.5 1237.1 298.5 1107.3 299.1zm0 117.5-.6.6c79.699 0 156.3 27.5 217.6 78.4-2.5 1.2-7.4 4.3-11 6.1L952.8 709.3c-18.4 10.4-29.4 30-29.4 51.4V1248l-155.1-89.4V755.8c-.1-187.099 151.601-338.9 339-339.2z" transform="rotate(240 1203 1203)"/><path d="M1107.3 299.1c-197.999 0-373.9 127.3-435.2 315.3L650 743.5v427.9c0 21.4 11 40.4 29.4 51.4l344.5 198.515V833.3h.1v-27.9L1372.7 604c33.715-19.52 70.44-32.857 108.47-39.828L1447.6 450.3C1361 353.5 1237.1 298.5 1107.3 299.1zm0 117.5-.6.6c79.699 0 156.3 27.5 217.6 78.4-2.5 1.2-7.4 4.3-11 6.1L952.8 709.3c-18.4 10.4-29.4 30-29.4 51.4V1248l-155.1-89.4V755.8c-.1-187.099 151.601-338.9 339-339.2z" transform="rotate(300 1203 1203)"/></g></svg>Codex</span><span>Agent SDKs</span><span><svg viewBox="0 0 24 24" class="lg" aria-hidden="true"><defs><linearGradient id="gm-16" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#1C7DFF"/><stop offset=".55" stop-color="#8E75B2"/><stop offset="1" stop-color="#E86A6A"/></linearGradient></defs><path fill="url(#gm-16)" d="M11.04 19.32Q12 21.51 12 24q0-2.49.93-4.68.96-2.19 2.58-3.81t3.81-2.55Q21.51 12 24 12q-2.49 0-4.68-.93a12.3 12.3 0 0 1-3.81-2.58 12.3 12.3 0 0 1-2.58-3.81Q12 2.49 12 0q0 2.49-.96 4.68-.93 2.19-2.55 3.81a12.3 12.3 0 0 1-3.81 2.58Q2.49 12 0 12q2.49 0 4.68.96 2.19.93 3.81 2.55t2.55 3.81"/></svg>Gemini releases</span><span>Prompt caching</span>
+                <span aria-hidden="true"><svg viewBox="0 0 24 24" class="lg" aria-hidden="true"><path fill="#D97757" d="m4.7144 15.9555 4.7174-2.6471.079-.2307-.079-.1275h-.2307l-.7893-.0486-2.6956-.0729-2.3375-.0971-2.2646-.1214-.5707-.1215-.5343-.7042.0546-.3522.4797-.3218.686.0608 1.5179.1032 2.2767.1578 1.6514.0972 2.4468.255h.3886l.0546-.1579-.1336-.0971-.1032-.0972L6.973 9.8356l-2.55-1.6879-1.3356-.9714-.7225-.4918-.3643-.4614-.1578-1.0078.6557-.7225.8803.0607.2246.0607.8925.686 1.9064 1.4754 2.4893 1.8336.3643.3035.1457-.1032.0182-.0728-.164-.2733-1.3539-2.4467-1.445-2.4893-.6435-1.032-.17-.6194c-.0607-.255-.1032-.4674-.1032-.7285L6.287.1335 6.6997 0l.9957.1336.419.3642.6192 1.4147 1.0018 2.2282 1.5543 3.0296.4553.8985.2429.8318.091.255h.1579v-.1457l.1275-1.706.2368-2.0947.2307-2.6957.0789-.7589.3764-.9107.7468-.4918.5828.2793.4797.686-.0668.4433-.2853 1.8517-.5586 2.9021-.3643 1.9429h.2125l.2429-.2429.9835-1.3053 1.6514-2.0643.7286-.8196.85-.9046.5464-.4311h1.0321l.759 1.1293-.34 1.1657-1.0625 1.3478-.8804 1.1414-1.2628 1.7-.7893 1.36.0729.1093.1882-.0183 2.8535-.607 1.5421-.2794 1.8396-.3157.8318.3886.091.3946-.3278.8075-1.967.4857-2.3072.4614-3.4364.8136-.0425.0304.0486.0607 1.5482.1457.6618.0364h1.621l3.0175.2247.7892.522.4736.6376-.079.4857-1.2142.6193-1.6393-.3886-3.825-.9107-1.3113-.3279h-.1822v.1093l1.0929 1.0686 2.0035 1.8092 2.5075 2.3314.1275.5768-.3218.4554-.34-.0486-2.2039-1.6575-.85-.7468-1.9246-1.621h-.1275v.17l.4432.6496 2.3436 3.5214.1214 1.0807-.17.3521-.6071.2125-.6679-.1214-1.3721-1.9246L14.38 17.959l-1.1414-1.9428-.1397.079-.674 7.2552-.3156.3703-.7286.2793-.6071-.4614-.3218-.7468.3218-1.4753.3886-1.9246.3157-1.53.2853-1.9004.17-.6314-.0121-.0425-.1397.0182-1.4328 1.9672-2.1796 2.9446-1.7243 1.8456-.4128.164-.7164-.3704.0667-.6618.4008-.5889 2.386-3.0357 1.4389-1.882.929-1.0868-.0062-.1579h-.0546l-6.3385 4.1164-1.1293.1457-.4857-.4554.0608-.7467.2307-.2429 1.9064-1.3114Z"/></svg>New Claude models</span><span aria-hidden="true"><svg viewBox="0 0 24 24" class="lg" aria-hidden="true"><path fill="#D97757" d="M21 10.5h3v3h-3v3h-1.5v3H18v-3h-1.5v3H15v-3H9v3H7.5v-3H6v3H4.5v-3H3v-3H0v-3h3v-6h18Zm-15 0h1.5v-3H6Zm10.5 0H18v-3h-1.5z"/></svg>Claude Code skills</span><span aria-hidden="true">Sub-agents</span><span aria-hidden="true"><svg viewBox="0 0 24 24" class="lg" aria-hidden="true"><path fill="#111" d="M13.85 0a4.16 4.16 0 0 0-2.95 1.217L1.456 10.66a.835.835 0 0 0 0 1.18.835.835 0 0 0 1.18 0l9.442-9.442a2.49 2.49 0 0 1 3.541 0 2.49 2.49 0 0 1 0 3.541L8.59 12.97l-.1.1a.835.835 0 0 0 0 1.18.835.835 0 0 0 1.18 0l.1-.098 7.03-7.034a2.49 2.49 0 0 1 3.542 0l.049.05a2.49 2.49 0 0 1 0 3.54l-8.54 8.54a1.96 1.96 0 0 0 0 2.755l1.753 1.753a.835.835 0 0 0 1.18 0 .835.835 0 0 0 0-1.18l-1.753-1.753a.266.266 0 0 1 0-.394l8.54-8.54a4.185 4.185 0 0 0 0-5.9l-.05-.05a4.16 4.16 0 0 0-2.95-1.218c-.2 0-.401.02-.6.048a4.17 4.17 0 0 0-1.17-3.552A4.16 4.16 0 0 0 13.85 0m0 3.333a.84.84 0 0 0-.59.245L6.275 10.56a4.186 4.186 0 0 0 0 5.902 4.186 4.186 0 0 0 5.902 0L19.16 9.48a.835.835 0 0 0 0-1.18.835.835 0 0 0-1.18 0l-6.985 6.984a2.49 2.49 0 0 1-3.54 0 2.49 2.49 0 0 1 0-3.54l6.983-6.985a.835.835 0 0 0 0-1.18.84.84 0 0 0-.59-.245"/></svg>MCP servers</span><span aria-hidden="true"><svg viewBox="250 250 1906 1906" class="lg" aria-hidden="true"><g fill="#111"><path d="M1107.3 299.1c-197.999 0-373.9 127.3-435.2 315.3L650 743.5v427.9c0 21.4 11 40.4 29.4 51.4l344.5 198.515V833.3h.1v-27.9L1372.7 604c33.715-19.52 70.44-32.857 108.47-39.828L1447.6 450.3C1361 353.5 1237.1 298.5 1107.3 299.1zm0 117.5-.6.6c79.699 0 156.3 27.5 217.6 78.4-2.5 1.2-7.4 4.3-11 6.1L952.8 709.3c-18.4 10.4-29.4 30-29.4 51.4V1248l-155.1-89.4V755.8c-.1-187.099 151.601-338.9 339-339.2z" transform="rotate(0 1203 1203)"/><path d="M1107.3 299.1c-197.999 0-373.9 127.3-435.2 315.3L650 743.5v427.9c0 21.4 11 40.4 29.4 51.4l344.5 198.515V833.3h.1v-27.9L1372.7 604c33.715-19.52 70.44-32.857 108.47-39.828L1447.6 450.3C1361 353.5 1237.1 298.5 1107.3 299.1zm0 117.5-.6.6c79.699 0 156.3 27.5 217.6 78.4-2.5 1.2-7.4 4.3-11 6.1L952.8 709.3c-18.4 10.4-29.4 30-29.4 51.4V1248l-155.1-89.4V755.8c-.1-187.099 151.601-338.9 339-339.2z" transform="rotate(60 1203 1203)"/><path d="M1107.3 299.1c-197.999 0-373.9 127.3-435.2 315.3L650 743.5v427.9c0 21.4 11 40.4 29.4 51.4l344.5 198.515V833.3h.1v-27.9L1372.7 604c33.715-19.52 70.44-32.857 108.47-39.828L1447.6 450.3C1361 353.5 1237.1 298.5 1107.3 299.1zm0 117.5-.6.6c79.699 0 156.3 27.5 217.6 78.4-2.5 1.2-7.4 4.3-11 6.1L952.8 709.3c-18.4 10.4-29.4 30-29.4 51.4V1248l-155.1-89.4V755.8c-.1-187.099 151.601-338.9 339-339.2z" transform="rotate(120 1203 1203)"/><path d="M1107.3 299.1c-197.999 0-373.9 127.3-435.2 315.3L650 743.5v427.9c0 21.4 11 40.4 29.4 51.4l344.5 198.515V833.3h.1v-27.9L1372.7 604c33.715-19.52 70.44-32.857 108.47-39.828L1447.6 450.3C1361 353.5 1237.1 298.5 1107.3 299.1zm0 117.5-.6.6c79.699 0 156.3 27.5 217.6 78.4-2.5 1.2-7.4 4.3-11 6.1L952.8 709.3c-18.4 10.4-29.4 30-29.4 51.4V1248l-155.1-89.4V755.8c-.1-187.099 151.601-338.9 339-339.2z" transform="rotate(180 1203 1203)"/><path d="M1107.3 299.1c-197.999 0-373.9 127.3-435.2 315.3L650 743.5v427.9c0 21.4 11 40.4 29.4 51.4l344.5 198.515V833.3h.1v-27.9L1372.7 604c33.715-19.52 70.44-32.857 108.47-39.828L1447.6 450.3C1361 353.5 1237.1 298.5 1107.3 299.1zm0 117.5-.6.6c79.699 0 156.3 27.5 217.6 78.4-2.5 1.2-7.4 4.3-11 6.1L952.8 709.3c-18.4 10.4-29.4 30-29.4 51.4V1248l-155.1-89.4V755.8c-.1-187.099 151.601-338.9 339-339.2z" transform="rotate(240 1203 1203)"/><path d="M1107.3 299.1c-197.999 0-373.9 127.3-435.2 315.3L650 743.5v427.9c0 21.4 11 40.4 29.4 51.4l344.5 198.515V833.3h.1v-27.9L1372.7 604c33.715-19.52 70.44-32.857 108.47-39.828L1447.6 450.3C1361 353.5 1237.1 298.5 1107.3 299.1zm0 117.5-.6.6c79.699 0 156.3 27.5 217.6 78.4-2.5 1.2-7.4 4.3-11 6.1L952.8 709.3c-18.4 10.4-29.4 30-29.4 51.4V1248l-155.1-89.4V755.8c-.1-187.099 151.601-338.9 339-339.2z" transform="rotate(300 1203 1203)"/></g></svg>Codex</span><span aria-hidden="true">Agent SDKs</span><span aria-hidden="true"><svg viewBox="0 0 24 24" class="lg" aria-hidden="true"><defs><linearGradient id="gm-21" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#1C7DFF"/><stop offset=".55" stop-color="#8E75B2"/><stop offset="1" stop-color="#E86A6A"/></linearGradient></defs><path fill="url(#gm-21)" d="M11.04 19.32Q12 21.51 12 24q0-2.49.93-4.68.96-2.19 2.58-3.81t3.81-2.55Q21.51 12 24 12q-2.49 0-4.68-.93a12.3 12.3 0 0 1-3.81-2.58 12.3 12.3 0 0 1-2.58-3.81Q12 2.49 12 0q0 2.49-.96 4.68-.93 2.19-2.55 3.81a12.3 12.3 0 0 1-3.81 2.58Q2.49 12 0 12q2.49 0 4.68.96 2.19.93 3.81 2.55t2.55 3.81"/></svg>Gemini releases</span><span aria-hidden="true">Prompt caching</span>
+              </div></div>
+              <div class="mq-row rev"><div class="mq-track">
+                <span>Evals and LLM-as-judge</span><span><svg viewBox="250 250 1906 1906" class="lg" aria-hidden="true"><g fill="#111"><path d="M1107.3 299.1c-197.999 0-373.9 127.3-435.2 315.3L650 743.5v427.9c0 21.4 11 40.4 29.4 51.4l344.5 198.515V833.3h.1v-27.9L1372.7 604c33.715-19.52 70.44-32.857 108.47-39.828L1447.6 450.3C1361 353.5 1237.1 298.5 1107.3 299.1zm0 117.5-.6.6c79.699 0 156.3 27.5 217.6 78.4-2.5 1.2-7.4 4.3-11 6.1L952.8 709.3c-18.4 10.4-29.4 30-29.4 51.4V1248l-155.1-89.4V755.8c-.1-187.099 151.601-338.9 339-339.2z" transform="rotate(0 1203 1203)"/><path d="M1107.3 299.1c-197.999 0-373.9 127.3-435.2 315.3L650 743.5v427.9c0 21.4 11 40.4 29.4 51.4l344.5 198.515V833.3h.1v-27.9L1372.7 604c33.715-19.52 70.44-32.857 108.47-39.828L1447.6 450.3C1361 353.5 1237.1 298.5 1107.3 299.1zm0 117.5-.6.6c79.699 0 156.3 27.5 217.6 78.4-2.5 1.2-7.4 4.3-11 6.1L952.8 709.3c-18.4 10.4-29.4 30-29.4 51.4V1248l-155.1-89.4V755.8c-.1-187.099 151.601-338.9 339-339.2z" transform="rotate(60 1203 1203)"/><path d="M1107.3 299.1c-197.999 0-373.9 127.3-435.2 315.3L650 743.5v427.9c0 21.4 11 40.4 29.4 51.4l344.5 198.515V833.3h.1v-27.9L1372.7 604c33.715-19.52 70.44-32.857 108.47-39.828L1447.6 450.3C1361 353.5 1237.1 298.5 1107.3 299.1zm0 117.5-.6.6c79.699 0 156.3 27.5 217.6 78.4-2.5 1.2-7.4 4.3-11 6.1L952.8 709.3c-18.4 10.4-29.4 30-29.4 51.4V1248l-155.1-89.4V755.8c-.1-187.099 151.601-338.9 339-339.2z" transform="rotate(120 1203 1203)"/><path d="M1107.3 299.1c-197.999 0-373.9 127.3-435.2 315.3L650 743.5v427.9c0 21.4 11 40.4 29.4 51.4l344.5 198.515V833.3h.1v-27.9L1372.7 604c33.715-19.52 70.44-32.857 108.47-39.828L1447.6 450.3C1361 353.5 1237.1 298.5 1107.3 299.1zm0 117.5-.6.6c79.699 0 156.3 27.5 217.6 78.4-2.5 1.2-7.4 4.3-11 6.1L952.8 709.3c-18.4 10.4-29.4 30-29.4 51.4V1248l-155.1-89.4V755.8c-.1-187.099 151.601-338.9 339-339.2z" transform="rotate(180 1203 1203)"/><path d="M1107.3 299.1c-197.999 0-373.9 127.3-435.2 315.3L650 743.5v427.9c0 21.4 11 40.4 29.4 51.4l344.5 198.515V833.3h.1v-27.9L1372.7 604c33.715-19.52 70.44-32.857 108.47-39.828L1447.6 450.3C1361 353.5 1237.1 298.5 1107.3 299.1zm0 117.5-.6.6c79.699 0 156.3 27.5 217.6 78.4-2.5 1.2-7.4 4.3-11 6.1L952.8 709.3c-18.4 10.4-29.4 30-29.4 51.4V1248l-155.1-89.4V755.8c-.1-187.099 151.601-338.9 339-339.2z" transform="rotate(240 1203 1203)"/><path d="M1107.3 299.1c-197.999 0-373.9 127.3-435.2 315.3L650 743.5v427.9c0 21.4 11 40.4 29.4 51.4l344.5 198.515V833.3h.1v-27.9L1372.7 604c33.715-19.52 70.44-32.857 108.47-39.828L1447.6 450.3C1361 353.5 1237.1 298.5 1107.3 299.1zm0 117.5-.6.6c79.699 0 156.3 27.5 217.6 78.4-2.5 1.2-7.4 4.3-11 6.1L952.8 709.3c-18.4 10.4-29.4 30-29.4 51.4V1248l-155.1-89.4V755.8c-.1-187.099 151.601-338.9 339-339.2z" transform="rotate(300 1203 1203)"/></g></svg>OpenAI API</span><span>RAG patterns</span><span>Structured outputs</span><span>Embeddings and re-ranking</span><span>Parallel agents</span><span>Spec-driven development</span><span>Streaming UX</span>
+                <span aria-hidden="true">Evals and LLM-as-judge</span><span aria-hidden="true"><svg viewBox="250 250 1906 1906" class="lg" aria-hidden="true"><g fill="#111"><path d="M1107.3 299.1c-197.999 0-373.9 127.3-435.2 315.3L650 743.5v427.9c0 21.4 11 40.4 29.4 51.4l344.5 198.515V833.3h.1v-27.9L1372.7 604c33.715-19.52 70.44-32.857 108.47-39.828L1447.6 450.3C1361 353.5 1237.1 298.5 1107.3 299.1zm0 117.5-.6.6c79.699 0 156.3 27.5 217.6 78.4-2.5 1.2-7.4 4.3-11 6.1L952.8 709.3c-18.4 10.4-29.4 30-29.4 51.4V1248l-155.1-89.4V755.8c-.1-187.099 151.601-338.9 339-339.2z" transform="rotate(0 1203 1203)"/><path d="M1107.3 299.1c-197.999 0-373.9 127.3-435.2 315.3L650 743.5v427.9c0 21.4 11 40.4 29.4 51.4l344.5 198.515V833.3h.1v-27.9L1372.7 604c33.715-19.52 70.44-32.857 108.47-39.828L1447.6 450.3C1361 353.5 1237.1 298.5 1107.3 299.1zm0 117.5-.6.6c79.699 0 156.3 27.5 217.6 78.4-2.5 1.2-7.4 4.3-11 6.1L952.8 709.3c-18.4 10.4-29.4 30-29.4 51.4V1248l-155.1-89.4V755.8c-.1-187.099 151.601-338.9 339-339.2z" transform="rotate(60 1203 1203)"/><path d="M1107.3 299.1c-197.999 0-373.9 127.3-435.2 315.3L650 743.5v427.9c0 21.4 11 40.4 29.4 51.4l344.5 198.515V833.3h.1v-27.9L1372.7 604c33.715-19.52 70.44-32.857 108.47-39.828L1447.6 450.3C1361 353.5 1237.1 298.5 1107.3 299.1zm0 117.5-.6.6c79.699 0 156.3 27.5 217.6 78.4-2.5 1.2-7.4 4.3-11 6.1L952.8 709.3c-18.4 10.4-29.4 30-29.4 51.4V1248l-155.1-89.4V755.8c-.1-187.099 151.601-338.9 339-339.2z" transform="rotate(120 1203 1203)"/><path d="M1107.3 299.1c-197.999 0-373.9 127.3-435.2 315.3L650 743.5v427.9c0 21.4 11 40.4 29.4 51.4l344.5 198.515V833.3h.1v-27.9L1372.7 604c33.715-19.52 70.44-32.857 108.47-39.828L1447.6 450.3C1361 353.5 1237.1 298.5 1107.3 299.1zm0 117.5-.6.6c79.699 0 156.3 27.5 217.6 78.4-2.5 1.2-7.4 4.3-11 6.1L952.8 709.3c-18.4 10.4-29.4 30-29.4 51.4V1248l-155.1-89.4V755.8c-.1-187.099 151.601-338.9 339-339.2z" transform="rotate(180 1203 1203)"/><path d="M1107.3 299.1c-197.999 0-373.9 127.3-435.2 315.3L650 743.5v427.9c0 21.4 11 40.4 29.4 51.4l344.5 198.515V833.3h.1v-27.9L1372.7 604c33.715-19.52 70.44-32.857 108.47-39.828L1447.6 450.3C1361 353.5 1237.1 298.5 1107.3 299.1zm0 117.5-.6.6c79.699 0 156.3 27.5 217.6 78.4-2.5 1.2-7.4 4.3-11 6.1L952.8 709.3c-18.4 10.4-29.4 30-29.4 51.4V1248l-155.1-89.4V755.8c-.1-187.099 151.601-338.9 339-339.2z" transform="rotate(240 1203 1203)"/><path d="M1107.3 299.1c-197.999 0-373.9 127.3-435.2 315.3L650 743.5v427.9c0 21.4 11 40.4 29.4 51.4l344.5 198.515V833.3h.1v-27.9L1372.7 604c33.715-19.52 70.44-32.857 108.47-39.828L1447.6 450.3C1361 353.5 1237.1 298.5 1107.3 299.1zm0 117.5-.6.6c79.699 0 156.3 27.5 217.6 78.4-2.5 1.2-7.4 4.3-11 6.1L952.8 709.3c-18.4 10.4-29.4 30-29.4 51.4V1248l-155.1-89.4V755.8c-.1-187.099 151.601-338.9 339-339.2z" transform="rotate(300 1203 1203)"/></g></svg>OpenAI API</span><span aria-hidden="true">RAG patterns</span><span aria-hidden="true">Structured outputs</span><span aria-hidden="true">Embeddings and re-ranking</span><span aria-hidden="true">Parallel agents</span><span aria-hidden="true">Spec-driven development</span><span aria-hidden="true">Streaming UX</span>
+              </div></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section id="skills" class="skills" aria-labelledby="skills-h">
+      <h2 id="skills-h">Skills</h2>
+      <dl class="skill-list">
+        <div style="--ai:1;--be:5"><dt>AI and LLMs</dt><dd>RAG pipelines, embeddings and re-ranking, vector search, LLM evals, MCP servers and tools, agents and tool use, OpenAI API, SSE streaming, prompt engineering, Claude Code agents</dd></div>
+        <div style="--ai:2;--be:1"><dt>Backend</dt><dd>NestJS, Node.js, TypeScript, REST, BFF APIs, auth (OTP, sessions), background jobs, Nx monorepos</dd></div>
+        <div style="--ai:3;--be:2"><dt>Data</dt><dd>PostgreSQL, Prisma, Redis, SQL, schema design, data migrations, idempotent sync pipelines</dd></div>
+        <div style="--ai:4;--be:3"><dt>Platforms</dt><dd>Strapi 4 and 5, Medusa, CRM and ERP integrations, telematics APIs</dd></div>
+        <div style="--ai:5;--be:4"><dt>DevOps</dt><dd>Docker, GitHub Actions, AWS, nginx, Sentry, zero-downtime cutovers</dd></div>
+        <div style="--ai:6;--be:6"><dt>Frontend and mobile</dt><dd>Next.js (App Router, SSR), React, React Native (New Architecture), Tailwind</dd></div>
+      </dl>
+      <div class="facts">
+        <div><h3>Education</h3><p><strong>B.Sc. Computer Science</strong>, Ben-Gurion University, 2021 to 2025</p></div>
+        <div><h3>Languages</h3><p>Hebrew (native), English (fluent), Arabic (conversational)</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="contact dark" aria-labelledby="contact-h">
+    <div class="contact-grid">
+    <div class="contact-copy">
+    <h2 id="contact-h">Let's build something</h2>
+    <p class="contact-lede"><img class="axo-contact" src="assets/axo/axo-happy.svg" alt="" aria-hidden="true">I'm happy to walk through any of these projects in depth.</p>
+    <ul class="links">
+      <li><a class="btn btn-primary" href="mailto:tamer11155@gmail.com">tamer11155@gmail.com</a></li>
+      <li><a class="btn btn-ghost" href="https://www.linkedin.com/in/tamer-abu-shakra" rel="noopener" target="_blank">LinkedIn</a></li>
+      <li><a class="btn btn-ghost" href="https://github.com/TamerAbu" rel="noopener" target="_blank">GitHub</a></li>
+      <li>
+        <a class="btn btn-ghost" data-only="ai" href="assets/Tamer-Abu-Shakra-CV-AI.pdf" download>Download CV</a>
+        <a class="btn btn-ghost" data-only="be" href="assets/Tamer-Abu-Shakra-CV-FullStack.pdf" download>Download CV</a>
+      </li>
+    </ul>
+    </div>
+    <div class="phone-cluster" aria-hidden="true">
+      <figure class="iphone c1" style="--sb:#000;--sbt:#fff"><div class="screen"><div class="status"><span>9:41</span><svg viewBox="0 0 54 12" aria-hidden="true"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="6" width="3" height="6" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/><rect x="25" y="1" width="23" height="10" rx="3" fill="none" stroke="currentColor" stroke-width="1.2"/><rect x="27" y="3" width="17" height="6" rx="1.5"/><rect x="49.5" y="4" width="2" height="4" rx="1"/></svg></div><img src="assets/shots/laufer-mobile.jpg" alt="" loading="lazy"></div></figure>
+      <figure class="iphone c2" style="--sb:#fff;--sbt:#111"><div class="screen"><div class="status"><span>9:41</span><svg viewBox="0 0 54 12" aria-hidden="true"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="6" width="3" height="6" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/><rect x="25" y="1" width="23" height="10" rx="3" fill="none" stroke="currentColor" stroke-width="1.2"/><rect x="27" y="3" width="17" height="6" rx="1.5"/><rect x="49.5" y="4" width="2" height="4" rx="1"/></svg></div><img src="assets/shots/metro-mobile.jpg" alt="" loading="lazy"></div></figure>
+      <figure class="iphone c3" style="--sb:#fff;--sbt:#111"><div class="screen"><div class="status"><span>9:41</span><svg viewBox="0 0 54 12" aria-hidden="true"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="6" width="3" height="6" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/><rect x="25" y="1" width="23" height="10" rx="3" fill="none" stroke="currentColor" stroke-width="1.2"/><rect x="27" y="3" width="17" height="6" rx="1.5"/><rect x="49.5" y="4" width="2" height="4" rx="1"/></svg></div><img src="assets/shots/freesbe-mobile.jpg" alt="" loading="lazy"></div></figure>
+    </div>
+    </div>
+    <p class="fine">Screenshots are of the live products, captured December 2026.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

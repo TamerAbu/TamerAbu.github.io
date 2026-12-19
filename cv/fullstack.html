@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Tamer Abu-Shakra CV</title>
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="cv.css">
+</head>
+<body>
+<main class="page">
+  <header>
+    <div>
+      <h1>Tamer Abu-Shakra</h1>
+      <p class="role">Backend-focused full-stack · NestJS · PostgreSQL</p>
+    </div>
+    <p class="contact">
+      <a href="mailto:tamer11155@gmail.com">tamer11155@gmail.com</a> · <a href="https://tamerabu.github.io/?lens=be">tamerabu.github.io</a><br>
+      <a href="https://www.linkedin.com/in/tamer-abu-shakra">linkedin.com/in/tamer-abu-shakra</a> · <a href="https://github.com/TamerAbu">github.com/TamerAbu</a>
+    </p>
+  </header>
+  <div class="band"></div>
+
+  <p class="summary">Backend-leaning full-stack engineer who designs APIs, data models and migrations and ships them to production with CI/CD. At Moveo I led a <b>backend re-platform that lost zero records</b> while users kept using the app, built the app's <b>leasing backend</b>, and designed a <b>greenfield commerce backend</b>. I also build with AI every day: <b>RAG search, evals and Claude Code agents</b>. <b>Claude Certified Developer – Foundations.</b></p>
+
+  <div class="facts">
+    <div><b>4</b><span>live client products I shipped at Moveo</span></div>
+    <div><b>0</b><span>records lost in a live backend re-platform</span></div>
+    <div><b>162</b><span>migrations in my own Supabase backend, 47 pgTAP suites</span></div>
+    <div><b>CCD-F</b><span>Claude Certified Developer, Foundations (Anthropic)</span></div>
+  </div>
+
+  <h2>Experience</h2>
+  <div class="job"><div><b>Full-Stack Engineer</b> <span>· Moveo Group, for Carasso Motors</span></div><time>2025 – present</time></div>
+
+  <h3>Backend re-platform <span>· Freesbe Connected Car app, lead backend engineer</span></h3>
+  <ul>
+    <li>Led the move from Strapi 4 to a <b>NestJS gateway with Prisma and PostgreSQL</b> in a TypeScript monorepo. A pass-through proxy and a <b>response-diff harness</b> proved parity endpoint by endpoint, so users never noticed the switch.</li>
+    <li>Built a <b>resumable migration CLI</b> (full, delta and resync modes) that moved every customer, car and notification <b>with zero data loss</b>, safe to re-run right up to cutover.</li>
+  </ul>
+
+  <h3>Backend services <span>· Freesbe app API, NestJS</span></h3>
+  <ul>
+    <li>Built the <b>leasing product</b> end to end behind a mobile BFF: one switcher for owned, guest and leased cars, service booking, and cases and referrals synced with the CRM.</li>
+    <li>Led the app's <b>React Native New Architecture</b> migration (Bridge to JSI) and own its iOS and Android releases.</li>
+  </ul>
+
+  <h3>Commerce backend <span>· Metro.co.il, greenfield</span></h3>
+  <ul>
+    <li>Designed a <b>NestJS gateway over Medusa and Strapi</b> that validates every upstream response, so a bad payload can't break a page, fed by an <b>idempotent catalog sync</b> across thousands of SKUs.</li>
+    <li>Shipped a <b>Next.js App Router</b> storefront with SSR, owned the URL architecture (slug policy, page types, legacy redirects), and set up <b>Docker and GitHub Actions</b> CI/CD with push-to-deploy.</li>
+  </ul>
+
+  <h3>Web and AI <span>· Laufer VIP, freesbe.com Smart Search</span></h3>
+  <ul>
+    <li>Built <b>Laufer VIP</b>'s booking portal: flight lookup first, then an accessible 8-step flow from service choice to payment.</li>
+    <li>Built the <b>RAG car search</b> on freesbe.com (intent extraction, embedding re-ranking, SSE streaming) with an <b>offline eval harness</b>, and an AI code-review agent built on Claude Code.</li>
+  </ul>
+
+  <h2>My own work</h2>
+  <div class="own">
+    <div><h3>LineApp and Studio.515</h3><p>Two <b>Expo</b> apps on one <b>Supabase</b> backend: Postgres with row-level security, RPCs, edge functions, 162 migrations and 47 pgTAP suites, plus a Hebrew AI assistant.</p></div>
+    <div><h3>Axo: AI Dev Exam Coach</h3><p>A native <b>SwiftUI</b> iPhone app for the Claude certification: 395 lesson steps, 216 exam-style questions and a timed mock exam.</p></div>
+    <div><h3>Lumora 1</h3><p>A concept launch site written from scratch in <b>WebGL, canvas and CSS</b> with no libraries. <a href="https://tamerabu.github.io/lumora/">tamerabu.github.io/lumora</a></p></div>
+  </div>
+
+  <h2>Skills</h2>
+  <dl class="skills">
+    <dt>Backend</dt><dd>NestJS, Node.js, TypeScript, REST and BFF APIs, auth and sessions, background jobs, Nx monorepos</dd>
+    <dt>Data</dt><dd>PostgreSQL, Prisma, Redis, SQL, Supabase, schema design, data migrations, idempotent sync pipelines</dd>
+    <dt>Platforms</dt><dd>Strapi 4 and 5, Medusa, CRM and ERP integrations, telematics APIs</dd>
+    <dt>DevOps</dt><dd>Docker, GitHub Actions, AWS, nginx, Sentry, zero-downtime cutovers</dd>
+    <dt>Frontend, AI</dt><dd>Next.js (App Router, SSR), React, React Native, Expo, SwiftUI, OpenAI API, RAG, evals, MCP</dd>
+  </dl>
+
+  <div class="foot">
+    <div><h2>Education</h2><p><b>B.Sc. Computer Science</b>, Ben-Gurion University · 2021 – 2025</p></div>
+    <div><h2>Languages</h2><p>Hebrew (native) · English (fluent) · Arabic (conversational)</p></div>
+  </div>
+</main>
+</body>
+</html>
