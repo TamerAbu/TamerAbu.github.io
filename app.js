@@ -738,9 +738,47 @@
   // The app preview video doesn't autoplay for people who prefer less motion.
   if (reduceMotion) document.querySelectorAll("video[autoplay]").forEach((v) => { v.removeAttribute("autoplay"); v.pause(); v.controls = true; });
 
+  /* ---------- Phones: a calmer layout ---------- */
+  const phone = window.matchMedia("(max-width: 760px)");
+
+  // The lens switch moves into the hero on a phone, so the header can carry the name.
+  const lensBox = document.querySelector(".bar .lens");
+  const lensHome = lensBox.parentNode;
+  const lensNext = lensBox.nextElementSibling;
+  const heroCopy = document.querySelector(".hero-copy");
+  const placeLens = () => {
+    if (phone.matches) heroCopy.insertBefore(lensBox, heroCopy.firstChild);
+    else lensHome.insertBefore(lensBox, lensNext);
+  };
+  placeLens();
+  phone.addEventListener("change", placeLens);
+
+  // The header steps aside while you scroll down and comes back when you scroll up.
+  let lastY = window.scrollY;
+  window.addEventListener("scroll", () => {
+    const y = window.scrollY;
+    if (Math.abs(y - lastY) < 6) return;
+    bar.classList.toggle("tuck", phone.matches && y > lastY && y > 140);
+    lastY = y;
+  }, { passive: true });
+
+  // Each case shows its first two points on a phone and keeps the rest one tap away.
+  document.querySelectorAll(".case .points").forEach((list) => {
+    const extra = list.children.length - 2;
+    if (extra < 1) return;
+    const more = document.createElement("button");
+    more.type = "button";
+    more.className = "more-points";
+    more.textContent = `${extra} more detail${extra > 1 ? "s" : ""}`;
+    list.classList.add("is-folded");
+    list.after(more);
+    more.addEventListener("click", () => { list.classList.remove("is-folded"); more.remove(); });
+  });
+
   // The one orchestrated moment: the console answers a first question on load.
+  // On a phone it waits to be asked, so the hero stays short.
   const opener = root.dataset.lens === "be"
     ? "What's the hardest thing you've shipped?"
     : "How does your car search work?";
-  setTimeout(() => ask(opener), reduceMotion ? 0 : 700);
+  if (!phone.matches) setTimeout(() => ask(opener), reduceMotion ? 0 : 700);
 })();
